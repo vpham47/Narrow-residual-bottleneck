@@ -1,0 +1,16 @@
+{
+  "task": "nq",
+  "model_key": "gemma2_it_9b",
+  "shard0": {
+    "n_seen": 224,
+    "n_clean_correct": 61,
+    "n_valid": 40,
+    "cut_found_rate": 0.75,
+    "narrow_rate": 0.7,
+    "mean_cut_size": 1.4,
+    "mean_n_ev": 2.825,
+    "mean_n_pool": 98.825,
+    "mean_null_enlarged": 0.005555555555555555,
+    "mean_null_control_only": 0.0
+  }
+}

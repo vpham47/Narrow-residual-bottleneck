@@ -1,0 +1,42 @@
+{
+  "pack_b": {
+    "n_valid": 10,
+    "per_layer": {
+      "0.25": {
+        "n_cases": 10,
+        "cut_found_rate": 1.0,
+        "mean_cut_size": 2.0,
+        "narrow_rate": 0.9,
+        "mean_null": 0.0
+      },
+      "0.393": {
+        "n_cases": 10,
+        "cut_found_rate": 1.0,
+        "mean_cut_size": 2.1,
+        "narrow_rate": 0.9,
+        "mean_null": 0.0
+      },
+      "0.536": {
+        "n_cases": 10,
+        "cut_found_rate": 1.0,
+        "mean_cut_size": 2.1,
+        "narrow_rate": 0.9,
+        "mean_null": 0.0
+      },
+      "0.714": {
+        "n_cases": 10,
+        "cut_found_rate": 0.0,
+        "mean_cut_size": null,
+        "narrow_rate": null,
+        "mean_null": null
+      },
+      "0.857": {
+        "n_cases": 10,
+        "cut_found_rate": 0.0,
+        "mean_cut_size": null,
+        "narrow_rate": null,
+        "mean_null": null
+      }
+    }
+  }
+}

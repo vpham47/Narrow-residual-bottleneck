@@ -1,0 +1,16 @@
+{
+  "task": "nq",
+  "model_key": "qwen_instruct_7b",
+  "shard0": {
+    "n_seen": 217,
+    "n_clean_correct": 47,
+    "n_valid": 40,
+    "cut_found_rate": 0.875,
+    "narrow_rate": 0.75,
+    "mean_cut_size": 1.6285714285714286,
+    "mean_n_ev": 2.8,
+    "mean_n_pool": 98.8,
+    "mean_null_enlarged": 0.0047619047619047615,
+    "mean_null_control_only": 0.0
+  }
+}

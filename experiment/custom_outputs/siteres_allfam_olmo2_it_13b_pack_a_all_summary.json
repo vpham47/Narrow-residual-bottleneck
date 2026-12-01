@@ -1,0 +1,13 @@
+{
+  "model_key": "olmo2_it_13b",
+  "pack": "pack_a",
+  "families": "all",
+  "n_valid": 20,
+  "block_input_residual": {
+    "cut_found": 0.4,
+    "narrow": 0.35,
+    "mean_size": 1.875,
+    "null": 0.046875,
+    "true_null_ratio": 8.533333333333333
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "prompt_count": 480,
+  "prompt_families": [
+    "mode_pick",
+    "route_pick",
+    "tool_mode_pick",
+    "claim_verify"
+  ],
+  "lexical_packs": [
+    "pack_a",
+    "pack_b"
+  ],
+  "examples_per_family_per_pack": 60,
+  "max_prompt_length": 303
+}

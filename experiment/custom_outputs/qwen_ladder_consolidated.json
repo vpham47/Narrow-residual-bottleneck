@@ -1,0 +1,112 @@
+{
+  "cells": [
+    {
+      "cell": "qwen_instruct_1_5b/pack_a",
+      "scale_num": 1.5,
+      "clean_accuracy": 0.4,
+      "n_valid": 27,
+      "cut_found_rate": 0.8148148148148148,
+      "narrow_cut_rate": 0.37037037037037035,
+      "mean_cut_size": 4.090909090909091,
+      "null_relevant_qualify_rate": 0.041666666666666664
+    },
+    {
+      "cell": "qwen_instruct_1_5b/pack_b",
+      "scale_num": 1.5,
+      "clean_accuracy": 0.3458333333333333,
+      "n_valid": 28,
+      "cut_found_rate": 0.6428571428571429,
+      "narrow_cut_rate": 0.2857142857142857,
+      "mean_cut_size": 3.2222222222222223,
+      "null_relevant_qualify_rate": 0.004629629629629628
+    },
+    {
+      "cell": "qwen_instruct_3b/pack_a",
+      "scale_num": 3.0,
+      "clean_accuracy": 0.3364485981308411,
+      "n_valid": 60,
+      "cut_found_rate": 0.7833333333333333,
+      "narrow_cut_rate": 0.5666666666666667,
+      "mean_cut_size": 2.2127659574468086,
+      "null_relevant_qualify_rate": 0.010638297872340424
+    },
+    {
+      "cell": "qwen_instruct_3b/pack_b",
+      "scale_num": 3.0,
+      "clean_accuracy": 0.3521739130434783,
+      "n_valid": 60,
+      "cut_found_rate": 0.6833333333333333,
+      "narrow_cut_rate": 0.5166666666666667,
+      "mean_cut_size": 2.2195121951219514,
+      "null_relevant_qualify_rate": 0.004065040650406503
+    },
+    {
+      "cell": "qwen_instruct_7b/pack_a",
+      "scale_num": 7.0,
+      "clean_accuracy": 0.7891891891891892,
+      "n_valid": 100,
+      "cut_found_rate": 1.0,
+      "narrow_cut_rate": 0.9,
+      "mean_cut_size": 2.56,
+      "null_relevant_qualify_rate": 0.0175
+    },
+    {
+      "cell": "qwen_instruct_7b/pack_b",
+      "scale_num": 7.0,
+      "clean_accuracy": 0.8756476683937824,
+      "n_valid": 100,
+      "cut_found_rate": 1.0,
+      "narrow_cut_rate": 0.86,
+      "mean_cut_size": 2.4,
+      "null_relevant_qualify_rate": 0.01833333333333333
+    },
+    {
+      "cell": "qwen_instruct_14b/pack_a",
+      "scale_num": 14.0,
+      "clean_accuracy": 0.9328358208955224,
+      "n_valid": 60,
+      "cut_found_rate": 1.0,
+      "narrow_cut_rate": 1.0,
+      "mean_cut_size": 2.0,
+      "null_relevant_qualify_rate": 0.0
+    },
+    {
+      "cell": "qwen_instruct_14b/pack_b",
+      "scale_num": 14.0,
+      "clean_accuracy": 0.9197080291970803,
+      "n_valid": 60,
+      "cut_found_rate": 1.0,
+      "narrow_cut_rate": 0.95,
+      "mean_cut_size": 2.3833333333333333,
+      "null_relevant_qualify_rate": 0.025
+    }
+  ],
+  "overall": {
+    "n_cells_with_cut": 8,
+    "scales": [
+      1.5,
+      3.0,
+      7.0,
+      14.0
+    ],
+    "by_scale_acc": [
+      0.373,
+      0.344,
+      0.832,
+      0.926
+    ],
+    "by_scale_cut_size": [
+      3.657,
+      2.216,
+      2.48,
+      2.192
+    ],
+    "pearson_cutsize_vs_accuracy_NAIVE_BIASED": -0.43746384598133387,
+    "pearson_cutsize_vs_params_NAIVE_BIASED": -0.5628894607205573,
+    "cut_size_monotone_decreasing_in_scale_NAIVE": false,
+    "within_prompt_FE_slope_cut_vs_logscale": -0.5803803947479479,
+    "within_prompt_FE_partial_r": -0.24193908887463625,
+    "within_prompt_FE_n_obs": 380,
+    "within_prompt_FE_n_prompts": 153
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "pack_a": {
+    "n_cases": 134,
+    "n_valid": 60,
+    "clean_accuracy": 0.9328358208955224,
+    "cut_found_rate": 1.0,
+    "pos_narrow_cut_rate": 1.0,
+    "pos_singleton_cut_rate": 0.0,
+    "mean_pos_min_cut_size": 2.0,
+    "mean_null_relevant_qualify_rate": 0.0,
+    "mean_null_all_qualify_rate": 0.0
+  },
+  "pack_b": {
+    "n_cases": 137,
+    "n_valid": 60,
+    "clean_accuracy": 0.9197080291970803,
+    "cut_found_rate": 1.0,
+    "pos_narrow_cut_rate": 0.95,
+    "pos_singleton_cut_rate": 0.0,
+    "mean_pos_min_cut_size": 2.3833333333333333,
+    "mean_null_relevant_qualify_rate": 0.025,
+    "mean_null_all_qualify_rate": 0.005000000000000001
+  }
+}

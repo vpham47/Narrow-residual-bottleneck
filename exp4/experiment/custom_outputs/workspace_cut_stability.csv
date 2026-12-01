@@ -1,0 +1,4 @@
+parameter_scale,prompt_family,example_rank,exact_match,jaccard
+1.5B,mode_pick,6,False,0.6666666666666666
+3B,mode_pick,6,False,0.5
+3B,claim_verify,2,False,0.75

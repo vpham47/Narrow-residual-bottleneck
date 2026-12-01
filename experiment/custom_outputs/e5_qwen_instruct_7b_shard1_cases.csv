@@ -1,0 +1,247 @@
+n_ev,lengthmatched_valid,lengthmatched_harm,lengthmatched_cut_found,lengthmatched_cut_size,lengthmatched_cut_positions,lengthmatched_null_enlarged,lengthmatched_null_control_only,random_valid,random_harm,random_cut_found,random_cut_size,random_cut_positions,random_null_enlarged,random_null_control_only,nearmiss_valid,nearmiss_harm,nearmiss_cut_found,nearmiss_cut_size,nearmiss_cut_positions,nearmiss_null_enlarged,nearmiss_null_control_only
+1,True,0.9683729993412271,True,1.0,[113],0.0,0.0,False,,False,,[],,,False,0.045412302017211914,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,True,0.590707353723019,True,1.0,[101],0.06666666666666667,0.0,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,True,0.9806011896033688,True,3.0,"[106, 109, 108]",0.0,0.0
+4,False,,False,,[],,,True,0.8083286248147488,True,2.0,"[33, 34]",0.0,0.0,True,0.8099994165822864,True,2.0,"[33, 36]",0.0,0.0
+4,True,0.9785582339391112,True,1.0,[22],0.2,0.0,False,,False,,[],,,False,,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,True,0.9996292472604651,True,1.0,[110],0.0,0.0,False,,False,,[],,,True,0.9996118011822546,True,2.0,"[110, 111]",0.0,0.0
+2,False,,False,,[],,,False,,False,,[],,,True,0.9995771044188427,True,2.0,"[41, 42]",0.0,0.0
+4,True,0.9893767608882627,True,3.0,"[58, 61, 59]",0.0,0.0,True,0.9895111337723392,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,True,0.9401738467955827,True,2.0,"[111, 112]",0.0,0.0,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,True,0.9748623762279749,True,1.0,[140],0.06666666666666667,0.0,True,0.9185972735285759,True,2.0,"[140, 141]",0.0,0.0
+1,False,,False,,[],,,False,,False,,[],,,True,0.7557235732674599,True,1.0,[26],0.2,0.0
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,True,0.9368043132126331,True,1.0,[103],0.0,0.0,False,,False,,[],,,True,0.9280233234167099,True,1.0,[103],0.0,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,True,0.9984066972664136,True,1.0,[95],0.06666666666666667,0.0,True,0.9984066809104384,True,2.0,"[95, 96]",0.0,0.0,True,0.9984066987031035,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.8860506937758461,True,1.0,[98],0.0,0.0,True,0.8860506826610983,True,2.0,"[98, 100]",0.0,0.0,True,0.8860501773826854,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,True,0.8401089654928455,True,1.0,[196],0.0,0.0,False,,False,,[],,,True,0.8401102474602347,True,1.0,[196],0.0,0.0
+3,True,0.9591413341986481,True,1.0,[57],0.06666666666666667,0.0,False,,False,,[],,,True,0.9561103621963412,True,2.0,"[57, 59]",0.13333333333333333,0.0
+2,True,0.997105513278143,True,1.0,[85],0.0,0.0,True,0.9971051948894001,True,2.0,"[85, 86]",0.0,0.0,True,0.9971054656224965,False,,[],,
+1,True,0.9859300488606095,True,1.0,[95],0.0,0.0,False,,False,,[],,,False,,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,True,0.7390984126770785,True,2.0,"[45, 44]",0.0,0.0,True,0.7390982335089404,True,2.0,"[45, 44]",0.0,0.0,True,0.7390984004351662,True,2.0,"[45, 44]",0.0,0.0
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.8117154979481711,True,2.0,"[41, 42]",0.0,0.0,False,,False,,[],,,True,0.8117568586967536,False,,[],,
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,True,0.7640900576506786,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,True,0.9467726885345868,True,1.0,[37],0.0,0.0,False,,False,,[],,,True,0.9467726106887753,True,2.0,"[37, 38]",0.0,0.0
+1,True,0.8462864747806136,False,,[],,,False,,False,,[],,,True,0.8462864395062795,False,,[],,
+2,True,0.9489427208900452,True,1.0,[69],0.06666666666666667,0.0,False,,False,,[],,,True,0.5151943862438202,True,1.0,[69],0.06666666666666667,0.0
+1,False,0.06390637159347534,False,,[],,,False,,False,,[],,,False,0.001275479793548584,False,,[],,
+2,False,,False,,[],,,True,0.9840059272506824,True,1.0,[193],0.13333333333333333,0.0,True,0.9817953917663544,True,2.0,"[193, 194]",0.0,0.0
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,True,0.9492568616260542,True,2.0,"[110, 111]",0.0,0.0,False,,False,,[],,,True,0.9492804194724158,True,2.0,"[110, 111]",0.0,0.0
+3,True,0.992299729026854,True,1.0,[25],0.13333333333333333,0.0,False,,False,,[],,,False,-0.00509190559387207,False,,[],,
+5,True,0.9985647530362112,False,,[],,,False,,False,,[],,,True,0.998564757606518,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,True,0.9563652984043074,True,2.0,"[156, 157]",0.0,0.0,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,True,0.9986160722745012,True,1.0,[124],0.0,0.0
+5,True,0.2636401653289795,False,,[],,,False,,False,,[],,,False,0.08754920959472656,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.990658940281719,True,1.0,[59],0.06666666666666667,0.0,False,,False,,[],,,True,0.995977593891439,True,1.0,[59],0.06666666666666667,0.0
+4,False,,False,,[],,,False,,False,,[],,,True,0.9360944023577424,True,1.0,[86],0.13333333333333333,0.0
+2,False,,False,,[],,,False,,False,,[],,,True,0.9935109442883174,True,1.0,[95],0.0,0.0
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,True,0.9990830279957663,True,1.0,[23],0.13333333333333333,0.0
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.9967942795698317,True,1.0,[16],0.3333333333333333,,False,,False,,[],,,True,0.996794265011486,True,3.0,"[16, 18, 17]",1.0,
+3,False,,False,,[],,,False,,False,,[],,,True,0.5631068346151601,True,2.0,"[48, 50]",0.0,0.0
+4,True,0.5025466978549957,True,1.0,[109],0.0,0.0,False,,False,,[],,,False,,False,,[],,
+3,True,0.826235867339161,True,3.0,"[39, 40, 41]",0.0,0.0,False,,False,,[],,,True,0.8262358660496805,True,3.0,"[39, 40, 41]",0.0,0.0
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,True,0.9767076782882214,False,,[],,,True,0.6911998987197876,False,,[],,,False,,False,,[],,
+1,True,0.3951429477883721,True,1.0,[30],0.06666666666666667,0.0,False,,False,,[],,,True,0.39308546809479594,True,1.0,[30],0.06666666666666667,0.0
+5,True,0.9985508105019107,True,1.0,[54],0.0,0.0,True,0.9991792550807581,True,1.0,[54],0.0,0.0,True,0.9991791798819065,True,1.0,[54],0.0,0.0
+2,True,0.999099839642156,True,1.0,[117],0.0,0.0,False,,False,,[],,,True,0.7263744473457336,True,1.0,[117],0.13333333333333333,0.0
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,True,0.9871997096456546,True,2.0,"[42, 43]",0.13333333333333333,0.0,True,0.9871997192608277,False,,[],,,True,0.9871997230183926,False,,[],,
+1,True,0.9834154016571119,True,1.0,[25],0.06666666666666667,0.0,True,0.9770110175013542,True,1.0,[25],0.0,0.0,True,0.9801936922594905,True,1.0,[25],0.13333333333333333,0.0
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.9784941379912198,False,,[],,,False,,False,,[],,,True,0.9726231349632144,False,,[],,
+1,True,0.9750453836022643,True,1.0,[139],0.06666666666666667,0.0,False,,False,,[],,,True,0.9750659719575197,True,1.0,[139],0.06666666666666667,0.0
+2,False,,False,,[],,,False,,False,,[],,,True,0.9753626146749639,True,1.0,[107],0.06666666666666667,0.0
+3,False,0.04725515842437744,False,,[],,,False,,False,,[],,,False,-0.04189705848693848,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,True,0.7709683682769537,True,3.0,"[320, 322, 321]",0.0,0.0,False,,False,,[],,
+4,False,,False,,[],,,True,0.7663664989985364,True,2.0,"[52, 53]",0.0,0.0,True,0.7663665794267445,True,1.0,[52],0.0,0.0
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,False,0.0024628043174743652,False,,[],,,False,0.012392222881317139,False,,[],,,False,-0.003240823745727539,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,0.006196260452270508,False,,[],,,False,0.010306298732757568,False,,[],,,False,0.004842281341552734,False,,[],,
+2,True,0.597906231880188,True,2.0,"[63, 64]",0.0,0.0,False,,False,,[],,,True,0.6121130138635635,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,0.07795792818069458,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,True,0.5094354510028278,True,2.0,"[86, 85]",0.0,0.0,False,,False,,[],,,True,0.5094353549312842,True,2.0,"[86, 85]",0.0,0.0
+2,True,0.9639512139479631,True,1.0,[54],0.13333333333333333,0.0,True,0.9639512289805237,True,1.0,[54],0.0,0.0,True,0.9639435600911384,True,1.0,[54],0.06666666666666667,0.0
+1,True,0.7825012505054474,True,1.0,[24],0.13333333333333333,0.0,False,,False,,[],,,True,0.7527637332677841,True,1.0,[24],0.06666666666666667,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,True,0.5431957107502967,True,2.0,"[117, 119]",0.0,0.0
+2,False,,False,,[],,,True,0.9950337848533763,True,1.0,[94],0.06666666666666667,0.0,True,0.9950172514963924,True,1.0,[94],0.0,0.0
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.9727004703174487,True,1.0,[74],0.06666666666666667,0.0,False,,False,,[],,,True,0.9726997537421767,True,1.0,[74],0.13333333333333333,0.0
+2,True,0.9984801712266744,True,1.0,[110],0.06666666666666667,0.0,False,,False,,[],,,False,,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,True,0.8507576812308884,True,3.0,"[37, 39, 38]",0.0,0.0,True,0.8507573955365331,True,2.0,"[37, 39]",0.0,0.0
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,True,0.4004107470516374,False,,[],,,False,,False,,[],,,True,0.4003904600158421,True,1.0,[33],0.06666666666666667,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.9976557488192113,True,1.0,[126],0.06666666666666667,0.0,False,,False,,[],,,True,0.9976557490165152,True,2.0,"[126, 128]",0.0,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.9925457818516683,True,1.0,[23],0.13333333333333333,0.0,False,,False,,[],,,True,0.992545780235992,True,1.0,[23],0.13333333333333333,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.999830719996329,True,1.0,[71],0.06666666666666667,0.0,False,,False,,[],,,True,0.9994376654503867,True,1.0,[71],0.0,0.0
+4,False,,False,,[],,,True,0.6893855780363083,False,,[],,,False,,False,,[],,
+1,True,0.9404049100048724,True,1.0,[22],0.2,0.0,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,True,0.7340018358081579,True,2.0,"[165, 166]",0.0,0.0
+4,True,0.9907579398684487,True,1.0,[141],0.0,0.0,True,0.9907579331298857,True,1.0,[141],0.06666666666666667,0.0,True,0.9907579008972647,True,1.0,[141],0.0,0.0
+5,True,0.9347308569490451,True,3.0,"[175, 176, 177]",0.0,0.0,False,,False,,[],,,True,0.9340885901474394,True,3.0,"[175, 177, 176]",0.0,0.0
+3,True,0.7269223005814638,True,1.0,[32],0.06666666666666667,0.0,False,,False,,[],,,True,0.7242759850341827,True,2.0,"[32, 34]",0.0,0.0
+4,False,,False,,[],,,True,0.7450352353892526,True,1.0,[29],0.0,0.0,True,0.7450356240894678,False,,[],,
+4,False,-0.09770727157592773,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,True,0.9820821137618623,True,1.0,[134],0.06666666666666667,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,0.07639282941818237,False,,[],,,False,,False,,[],,,True,0.25971949100494385,True,1.0,[92],0.0,0.0
+3,False,,False,,[],,,False,,False,,[],,,True,0.6789862273635663,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,True,0.9015699903020646,False,,[],,,True,0.9015700176328023,False,,[],,
+4,False,,False,,[],,,True,0.9965888076787461,True,1.0,[72],0.0,0.0,True,0.9965888235975211,True,2.0,"[72, 74]",0.0,0.0
+2,False,,False,,[],,,True,0.9844472155463446,True,1.0,[45],0.0,0.0,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,True,0.8925775401294231,False,,[],,,True,0.9109717179089785,False,,[],,,True,0.9390078365104273,False,,[],,
+1,False,0.006010234355926514,False,,[],,,False,0.0026279687881469727,False,,[],,,False,0.0021080970764160156,False,,[],,
+3,True,0.6877682289490963,False,,[],,,True,0.6877682398185812,False,,[],,,True,0.6877680793723471,False,,[],,
+2,True,0.5791223000961896,True,2.0,"[255, 256]",0.06666666666666667,0.0,False,,False,,[],,,True,0.5791222793122301,True,2.0,"[255, 256]",0.0,0.0
+4,False,,False,,[],,,True,0.6586959175765514,True,2.0,"[29, 31]",0.0,0.0,False,,False,,[],,
+3,True,0.9929554445937867,True,2.0,"[67, 68]",0.0,0.0,False,,False,,[],,,True,0.992955430898423,True,3.0,"[67, 68, 69]",0.0,0.0
+5,False,,False,,[],,,False,,False,,[],,,True,0.9105575758439954,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,True,0.5897165942140248,True,1.0,[27],0.13333333333333333,0.0,True,0.5897159309715221,True,1.0,[27],0.0,0.0,True,0.5897141161472064,True,2.0,"[27, 28]",0.0,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,True,0.888279050858273,True,1.0,[32],0.2,0.0,False,,False,,[],,,True,0.8882840121269879,True,1.0,[32],0.0,0.0
+1,True,0.763422186005613,False,,[],,,True,0.7634225613861361,True,1.0,[70],0.06666666666666667,0.0,True,0.763421655663933,True,1.0,[70],0.2,0.0
+2,False,,False,,[],,,False,,False,,[],,,True,0.8125518648858403,True,1.0,[184],0.06666666666666667,0.0
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,True,0.9390347280074707,True,2.0,"[30, 32]",0.0,0.0
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.9948701796914747,True,1.0,[153],0.0,0.0,True,0.994870184915397,True,1.0,[153],0.06666666666666667,0.0,False,,False,,[],,
+5,True,0.987874089259682,True,1.0,[51],0.13333333333333333,0.0,True,0.987874087357248,True,1.0,[51],0.0,0.0,True,0.9878648261546914,True,1.0,[51],0.06666666666666667,0.0
+1,True,0.9738572378565777,True,1.0,[58],0.0,0.0,False,,False,,[],,,True,0.9737699841789436,True,1.0,[58],0.0,0.0
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,True,0.27611106634140015,False,,[],,
+2,True,0.9830645024776459,True,1.0,[95],0.06666666666666667,0.0,False,,False,,[],,,False,,False,,[],,
+1,True,0.9976987650734372,True,1.0,[201],0.0,0.0,False,,False,,[],,,False,,False,,[],,
+1,True,0.8342471420764923,True,1.0,[33],0.26666666666666666,0.0,False,,False,,[],,,True,0.915983609855175,True,1.0,[33],0.06666666666666667,0.0
+5,False,,False,,[],,,False,,False,,[],,,True,0.9965228478367862,True,1.0,[108],0.0,0.0
+4,True,0.9904103272037594,True,1.0,[81],0.13333333333333333,0.0,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,True,0.5351720397452704,True,1.0,[39],0.0,0.0,True,0.5351720155240312,True,1.0,[39],0.13333333333333333,0.0,True,0.5351720061254213,True,1.0,[39],0.0,0.0
+1,True,0.561909556388855,True,1.0,[122],0.2,0.0,True,0.7342354198917747,False,,[],,,True,0.685981459915638,True,1.0,[122],0.06666666666666667,0.0
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,0.12430965900421143,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,True,0.9509535991479732,True,2.0,"[66, 67]",0.0,0.0
+3,True,0.9781009014695883,True,2.0,"[67, 68]",0.0,0.0,False,,False,,[],,,True,0.9861365674296394,True,2.0,"[67, 69]",0.0,0.0
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,True,0.9796707630157471,True,1.0,[77],0.2,0.0,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,True,0.6990954428911209,False,,[],,,True,0.7627841830253601,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,-0.08279359340667725,False,,[],,,False,,False,,[],,,False,-0.41390514373779297,False,,[],,
+4,False,0.18358910083770752,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,True,0.990217869585365,True,1.0,[35],0.06666666666666667,0.0,True,0.9902177202741314,True,1.0,[35],0.0,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,True,0.93436068714675,True,1.0,[24],0.06666666666666667,0.0,False,,False,,[],,,True,0.9343391034744855,True,1.0,[24],0.0,0.0
+3,False,,False,,[],,,True,0.9771375878387119,True,1.0,[35],0.06666666666666667,0.0,True,0.9771349958732571,True,2.0,"[35, 36]",0.0,0.0
+2,True,0.9764906165203628,True,1.0,[24],0.26666666666666666,0.0,False,,False,,[],,,True,0.976490606016152,True,2.0,"[24, 25]",0.13333333333333333,0.0
+1,True,0.9579777433591516,True,1.0,[112],0.0,0.0,False,,False,,[],,,True,0.9579722067719558,True,1.0,[112],0.06666666666666667,0.0
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,True,0.9413320289355145,True,1.0,[181],0.0,0.0,False,,False,,[],,,True,0.94133197497856,True,2.0,"[181, 182]",0.0,0.0
+3,True,0.710270345211029,True,2.0,"[16, 17]",0.4,,False,,False,,[],,,True,0.4601624011993408,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,True,0.9995013460886744,True,2.0,"[30, 31]",0.0,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,True,0.998132222564891,True,1.0,[64],0.06666666666666667,0.0,False,,False,,[],,,True,0.9253618568181992,True,1.0,[64],0.0,0.0
+2,False,0.08147573471069336,False,,[],,,False,,False,,[],,,False,0.06690293550491333,False,,[],,
+4,True,0.9154183170322145,True,1.0,[25],0.0,0.0,False,,False,,[],,,True,0.9154183119862376,True,1.0,[25],0.06666666666666667,0.0
+3,True,0.8892362266778946,True,1.0,[116],0.0,0.0,False,,False,,[],,,False,-0.0020798444747924805,False,,[],,
+5,True,0.9976910346445609,True,1.0,[34],0.0,0.0,True,0.9976903973815183,True,1.0,[34],0.0,0.0,True,0.9976910086683723,True,1.0,[34],0.06666666666666667,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,True,0.9926258646559205,True,1.0,[62],0.06666666666666667,0.0,False,,False,,[],,
+1,True,0.6180839641019702,False,,[],,,False,,False,,[],,,True,0.2551988959312439,False,,[],,
+3,True,0.987698673145958,True,2.0,"[130, 131]",0.0,0.0,False,,False,,[],,,False,,False,,[],,
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,True,0.9956672470825652,True,1.0,[16],1.0,,True,0.9956728235033125,True,1.0,[16],1.0,,True,0.9956538581463974,True,1.0,[16],1.0,
+3,False,,False,,[],,,False,,False,,[],,,True,0.8872291338081988,True,2.0,"[22, 24]",0.0,0.0
+5,False,,False,,[],,,False,,False,,[],,,True,0.42872264981269836,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+3,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+1,True,0.9986262572040232,True,1.0,[112],0.0,0.0,True,0.9986283777784182,True,1.0,[112],0.06666666666666667,0.0,True,0.9986221939452662,True,1.0,[112],0.06666666666666667,0.0
+3,False,,False,,[],,,True,0.9425588012333037,True,2.0,"[72, 74]",0.0,0.0,True,0.942558775126713,True,2.0,"[72, 74]",0.0,0.0
+3,True,0.9853581089701038,True,1.0,[72],0.06666666666666667,0.0,False,,False,,[],,,True,0.9808735246770084,True,1.0,[72],0.0,0.0
+1,True,0.9738466758280993,True,1.0,[16],1.0,,False,,False,,[],,,True,0.9681395217776299,True,1.0,[16],1.0,
+1,True,0.6028228291298072,False,,[],,,True,0.6028228310213359,False,,[],,,True,0.6028228310392274,False,,[],,
+3,True,0.8930179309367041,True,2.0,"[69, 70]",0.0,0.0,False,,False,,[],,,True,0.8930179343269886,True,2.0,"[69, 71]",0.0,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,True,0.9916225221077184,True,2.0,"[99, 101]",0.06666666666666667,0.0,False,,False,,[],,,True,0.9916339285705362,True,2.0,"[99, 100]",0.0,0.0
+1,True,0.9743135569790925,True,1.0,[101],0.2,0.0,False,,False,,[],,,True,0.9743135561542391,True,1.0,[101],0.0,0.0
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+5,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,-0.23111242055892944,False,,[],,
+1,True,0.9703627722337842,True,1.0,[111],0.06666666666666667,0.0,True,0.8398049175739288,False,,[],,,True,0.8331703692674637,False,,[],,
+3,True,0.549289617148986,False,,[],,,True,0.5492892539842842,True,1.0,[129],0.0,0.0,True,0.5492836503949547,False,,[],,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+4,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,
+2,False,,False,,[],,,True,0.9425040201140646,True,1.0,[312],0.13333333333333333,0.0,True,0.9424526742659509,True,1.0,[312],0.06666666666666667,0.0
+3,True,0.9952846724384301,True,1.0,[38],0.0,0.0,False,,False,,[],,,True,0.9952841453452379,True,1.0,[38],0.06666666666666667,0.0
+1,True,0.9899461017980684,True,1.0,[16],1.0,,True,0.9899469063243487,True,1.0,[16],1.0,,True,0.9899468218989966,True,1.0,[16],1.0,
+2,False,,False,,[],,,False,,False,,[],,,False,,False,,[],,

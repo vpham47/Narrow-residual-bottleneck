@@ -1,0 +1,13 @@
+{
+  "pack_a": {
+    "n_cases": 159,
+    "n_valid": 60,
+    "clean_accuracy": 0.6477987421383647,
+    "cut_found_rate": 0.9333333333333333,
+    "pos_narrow_cut_rate": 0.65,
+    "pos_singleton_cut_rate": 0.016666666666666666,
+    "mean_pos_min_cut_size": 2.625,
+    "mean_null_relevant_qualify_rate": 0.0,
+    "mean_null_all_qualify_rate": 0.0
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "shard0": {
+    "n_seen": 319,
+    "n_clean_correct": 86,
+    "n_valid": 80,
+    "cut_found_rate": 0.9125,
+    "narrow_rate": 0.875,
+    "mean_cut_size": 1.4246575342465753,
+    "mean_n_ev": 2.6625,
+    "mean_n_pool": 13.4625,
+    "mean_null_enlarged": 0.0776255707762557,
+    "mean_null_control_only": 0.0
+  },
+  "shard1": {
+    "n_seen": 348,
+    "n_clean_correct": 89,
+    "n_valid": 80,
+    "cut_found_rate": 0.8375,
+    "narrow_rate": 0.8,
+    "mean_cut_size": 1.3582089552238805,
+    "mean_n_ev": 2.4125,
+    "mean_n_pool": 13.2625,
+    "mean_null_enlarged": 0.10074626865671642,
+    "mean_null_control_only": 0.0
+  },
+  "model_key": "qwen_instruct_7b"
+}

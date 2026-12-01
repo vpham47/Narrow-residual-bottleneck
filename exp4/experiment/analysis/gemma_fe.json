@@ -1,0 +1,14 @@
+{
+  "family": "Gemma2",
+  "scales": "2B vs 9B",
+  "beta_per_doubling": 0.384,
+  "cluster_robust_se": 0.1779,
+  "t": 2.159,
+  "p_value": 0.053804,
+  "n_matched_prompts": 12,
+  "n_obs": 24,
+  "mean_cut_size_by_scale": {
+    "2.0": 1.583,
+    "9.0": 2.417
+  }
+}

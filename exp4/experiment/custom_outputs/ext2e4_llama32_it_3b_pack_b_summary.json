@@ -1,0 +1,19 @@
+{
+  "model_key": "llama32_it_3b",
+  "model_family": "Llama3.2",
+  "parameter_scale": "3B",
+  "pack": "pack_b",
+  "band_lo": 14,
+  "band_hi": 27,
+  "n_heads": 24,
+  "head_dim": 128,
+  "n_cases": 131,
+  "n_valid": 40,
+  "clean_accuracy": 0.4122137404580153,
+  "head_cut_found_rate": 0.55,
+  "mean_head_cut_size": 5.863636363636363,
+  "narrow_rate": 0.0,
+  "keyhead_topk_qualify_rate": 0.0,
+  "random_head_null_rate": 0.0,
+  "n_found": 22
+}

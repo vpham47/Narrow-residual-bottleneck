@@ -1,0 +1,19 @@
+{
+  "model_key": "gemma2_it_9b",
+  "model_family": "Gemma2",
+  "parameter_scale": "9B",
+  "pack": "pack_a",
+  "band_lo": 21,
+  "band_hi": 41,
+  "n_heads": 16,
+  "head_dim": 256,
+  "n_cases": 52,
+  "n_valid": 40,
+  "clean_accuracy": 1.0,
+  "head_cut_found_rate": 0.6,
+  "mean_head_cut_size": 8.75,
+  "narrow_rate": 0.0,
+  "keyhead_topk_qualify_rate": 0.0,
+  "random_head_null_rate": 0.0,
+  "n_found": 24
+}

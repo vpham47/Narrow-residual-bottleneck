@@ -1,0 +1,28 @@
+{
+  "task": "hotpot",
+  "model_key": "qwen_instruct_7b",
+  "shard0": {
+    "n_seen": 438,
+    "n_clean_correct": 114,
+    "n_valid": 60,
+    "cut_found_rate": 0.6833333333333333,
+    "narrow_rate": 0.65,
+    "mean_cut_size": 1.3658536585365855,
+    "mean_n_ev": 2.966666666666667,
+    "mean_n_pool": 18.433333333333334,
+    "mean_null_enlarged": 0.058943089430894303,
+    "mean_null_control_only": 0.0
+  },
+  "shard1": {
+    "n_seen": 505,
+    "n_clean_correct": 133,
+    "n_valid": 60,
+    "cut_found_rate": 0.75,
+    "narrow_rate": 0.6666666666666666,
+    "mean_cut_size": 1.488888888888889,
+    "mean_n_ev": 2.85,
+    "mean_n_pool": 18.85,
+    "mean_null_enlarged": 0.03148148148148148,
+    "mean_null_control_only": 0.0
+  }
+}

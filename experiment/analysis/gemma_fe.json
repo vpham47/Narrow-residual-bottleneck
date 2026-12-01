@@ -1,0 +1,40 @@
+{
+  "family": "Gemma2",
+  "scales_available": [
+    2.0,
+    9.0
+  ],
+  "cells_missing": [
+    "gemladder_gemma2_it_27b_pack_a_cases.csv",
+    "gemladder_gemma2_it_27b_pack_b_cases.csv"
+  ],
+  "within_prompt_fe": {
+    "beta_per_doubling": 0.384,
+    "cluster_robust_se": 0.1779,
+    "t": 2.159,
+    "p_value": 0.053804,
+    "dof_clusters": 11,
+    "n_matched_prompts": 12,
+    "n_obs": 24,
+    "matched_pair_sign_rate": {
+      "n_pairs": 12,
+      "narrowing_pairs": 1,
+      "widening_pairs": 7,
+      "tied_pairs": 4,
+      "narrowing_rate": 0.0833
+    }
+  },
+  "naive_cell_mean_cut_size_by_scale": {
+    "2.0": 2.147,
+    "9.0": 2.819
+  },
+  "qwen2_5_reference_estimand": {
+    "beta_per_doubling": -0.4023,
+    "cluster_robust_se": 0.132,
+    "t": -3.048,
+    "p_value": 0.00272,
+    "n_obs": 380,
+    "n_matched_prompts": 153
+  },
+  "verdict": "Gemma2 within-prompt FE slope = 0.384/doubling (SE=0.1779, t=2.159, p=0.053804, n_obs=24, n_clusters=12), matched-pair narrowing rate = 0.0833. Qwen2.5 reference: -0.4023/doubling (p=0.00272). SIGN FLIPS vs Qwen2.5, NOT significant at p<0.05 -> the capability-scaling law DOES NOT (yet) CLEANLY REPLICATE in this family with the cells currently available ([2.0, 9.0]B)."
+}

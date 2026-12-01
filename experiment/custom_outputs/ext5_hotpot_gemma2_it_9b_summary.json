@@ -1,0 +1,28 @@
+{
+  "task": "hotpot",
+  "model_key": "gemma2_it_9b",
+  "shard0": {
+    "n_seen": 329,
+    "n_clean_correct": 127,
+    "n_valid": 60,
+    "cut_found_rate": 0.6,
+    "narrow_rate": 0.5833333333333334,
+    "mean_cut_size": 1.25,
+    "mean_n_ev": 2.683333333333333,
+    "mean_n_pool": 18.583333333333332,
+    "mean_null_enlarged": 0.0462962962962963,
+    "mean_null_control_only": 0.0
+  },
+  "shard1": {
+    "n_seen": 395,
+    "n_clean_correct": 159,
+    "n_valid": 60,
+    "cut_found_rate": 0.5,
+    "narrow_rate": 0.4666666666666667,
+    "mean_cut_size": 1.4666666666666666,
+    "mean_n_ev": 2.8,
+    "mean_n_pool": 18.8,
+    "mean_null_enlarged": 0.02777777777777778,
+    "mean_null_control_only": 0.0
+  }
+}

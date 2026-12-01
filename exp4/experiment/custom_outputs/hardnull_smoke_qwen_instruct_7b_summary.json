@@ -1,0 +1,12 @@
+{
+  "pack_a": {
+    "n_valid": 3,
+    "n_found": 3,
+    "mean_cut_size": 2.0,
+    "mean_null_relevant": 0.0,
+    "mean_null_importance_matched": 0.016666666666666666,
+    "topk_importance_qualify_rate": 1.0,
+    "greedy_true_min_rate": null,
+    "n_greedy_checked": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "model_key": "qwen3_8b",
+  "model_family": "Qwen3",
+  "parameter_scale": "8B",
+  "pack": "pack_a",
+  "band_lo": 18,
+  "band_hi": 35,
+  "n_heads": 32,
+  "head_dim": 128,
+  "n_cases": 53,
+  "n_valid": 40,
+  "clean_accuracy": 1.0,
+  "head_cut_found_rate": 0.9,
+  "mean_head_cut_size": 8.083333333333334,
+  "narrow_rate": 0.0,
+  "keyhead_topk_qualify_rate": 0.0,
+  "random_head_null_rate": 0.0,
+  "n_found": 36
+}

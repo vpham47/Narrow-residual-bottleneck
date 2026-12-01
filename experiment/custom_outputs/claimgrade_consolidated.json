@@ -1,0 +1,109 @@
+{
+  "complete": true,
+  "ext3": [
+    {
+      "model": "gemma2_it_9b",
+      "family": "Gemma2",
+      "pack": "pack_a",
+      "n": 37,
+      "mincut": 1.0,
+      "random": 0.24324324324324326
+    },
+    {
+      "model": "gemma2_it_9b",
+      "family": "Gemma2",
+      "pack": "pack_b",
+      "n": 17,
+      "mincut": 1.0,
+      "random": 0.5294117647058824
+    },
+    {
+      "model": "qwen_instruct_14b",
+      "family": "Qwen2.5",
+      "pack": "pack_a",
+      "n": 40,
+      "mincut": 1.0,
+      "random": 0.2
+    },
+    {
+      "model": "qwen_instruct_14b",
+      "family": "Qwen2.5",
+      "pack": "pack_b",
+      "n": 40,
+      "mincut": 1.0,
+      "random": 0.25
+    },
+    {
+      "model": "qwen_instruct_7b",
+      "family": "Qwen2.5",
+      "pack": "pack_a",
+      "n": 40,
+      "mincut": 1.0,
+      "random": 0.25
+    },
+    {
+      "model": "qwen_instruct_7b",
+      "family": "Qwen2.5",
+      "pack": "pack_b",
+      "n": 40,
+      "mincut": 1.0,
+      "random": 0.2
+    }
+  ],
+  "ext4b": [
+    {
+      "model": "gemma2_it_9b",
+      "family": "Gemma2",
+      "shard": "shard0",
+      "n_valid": 80,
+      "cut_found": 0.5875,
+      "narrow": 0.55,
+      "null": 0.5148936170212767
+    },
+    {
+      "model": "gemma2_it_9b",
+      "family": "Gemma2",
+      "shard": "shard1",
+      "n_valid": 80,
+      "cut_found": 0.5625,
+      "narrow": 0.525,
+      "null": 0.6755555555555556
+    },
+    {
+      "model": "qwen_instruct_14b",
+      "family": "Qwen2.5",
+      "shard": "shard0",
+      "n_valid": 80,
+      "cut_found": 0.8,
+      "narrow": 0.775,
+      "null": 0.5921875
+    },
+    {
+      "model": "qwen_instruct_14b",
+      "family": "Qwen2.5",
+      "shard": "shard1",
+      "n_valid": 80,
+      "cut_found": 0.775,
+      "narrow": 0.725,
+      "null": 0.6564516129032257
+    },
+    {
+      "model": "qwen_instruct_7b",
+      "family": "Qwen2.5",
+      "shard": "shard0",
+      "n_valid": 80,
+      "cut_found": 0.9125,
+      "narrow": 0.875,
+      "null": 0.5671232876712329
+    },
+    {
+      "model": "qwen_instruct_7b",
+      "family": "Qwen2.5",
+      "shard": "shard1",
+      "n_valid": 80,
+      "cut_found": 0.8375,
+      "narrow": 0.8,
+      "null": 0.6253731343283582
+    }
+  ]
+}

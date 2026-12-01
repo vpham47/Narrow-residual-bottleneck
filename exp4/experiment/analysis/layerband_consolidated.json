@@ -1,0 +1,98 @@
+{
+  "gemma2_it_9b_pack_a": {
+    "0.238": {
+      "n": 10,
+      "cut_found": 1.0,
+      "mean_size": 2.0,
+      "null": 0.0
+    },
+    "0.405": {
+      "n": 10,
+      "cut_found": 1.0,
+      "mean_size": 2.5,
+      "null": 0.0
+    },
+    "0.548": {
+      "n": 10,
+      "cut_found": 0.4,
+      "mean_size": 2.5,
+      "null": 0.0
+    },
+    "0.69": {
+      "n": 10,
+      "cut_found": 0.1,
+      "mean_size": 11.0,
+      "null": 0.0833
+    },
+    "0.857": {
+      "n": 10,
+      "cut_found": 0.0,
+      "mean_size": null,
+      "null": null
+    }
+  },
+  "qwen_instruct_7b_pack_a": {
+    "0.25": {
+      "n": 10,
+      "cut_found": 1.0,
+      "mean_size": 4.1,
+      "null": 0.1
+    },
+    "0.393": {
+      "n": 10,
+      "cut_found": 1.0,
+      "mean_size": 4.6,
+      "null": 0.175
+    },
+    "0.536": {
+      "n": 10,
+      "cut_found": 1.0,
+      "mean_size": 4.3,
+      "null": 0.0917
+    },
+    "0.714": {
+      "n": 10,
+      "cut_found": 0.2,
+      "mean_size": 3.0,
+      "null": 0.0
+    },
+    "0.857": {
+      "n": 10,
+      "cut_found": 0.0,
+      "mean_size": null,
+      "null": null
+    }
+  },
+  "qwen_instruct_7b_pack_b": {
+    "0.25": {
+      "n": 10,
+      "cut_found": 1.0,
+      "mean_size": 2.0,
+      "null": 0.0
+    },
+    "0.393": {
+      "n": 10,
+      "cut_found": 1.0,
+      "mean_size": 2.1,
+      "null": 0.0
+    },
+    "0.536": {
+      "n": 10,
+      "cut_found": 1.0,
+      "mean_size": 2.1,
+      "null": 0.0
+    },
+    "0.714": {
+      "n": 10,
+      "cut_found": 0.0,
+      "mean_size": null,
+      "null": null
+    },
+    "0.857": {
+      "n": 10,
+      "cut_found": 0.0,
+      "mean_size": null,
+      "null": null
+    }
+  }
+}

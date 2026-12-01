@@ -1,0 +1,4 @@
+=== Qwen2.5 ladder extension START 2026-07-08T20:18:35Z ===
+[extend] generating new ranks 61-120 ...
+Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+[FAIL] extend_prompts.py aborted (rc=49) -- see output above. Nothing else will run.

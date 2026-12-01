@@ -1,0 +1,27 @@
+{
+  "shard0": {
+    "n_seen": 378,
+    "n_clean_correct": 88,
+    "n_valid": 80,
+    "cut_found_rate": 0.5875,
+    "narrow_rate": 0.55,
+    "mean_cut_size": 1.3829787234042554,
+    "mean_n_ev": 2.6,
+    "mean_n_pool": 12.6125,
+    "mean_null_enlarged": 0.04609929078014184,
+    "mean_null_control_only": 0.0
+  },
+  "shard1": {
+    "n_seen": 434,
+    "n_clean_correct": 98,
+    "n_valid": 80,
+    "cut_found_rate": 0.5625,
+    "narrow_rate": 0.525,
+    "mean_cut_size": 1.511111111111111,
+    "mean_n_ev": 2.3375,
+    "mean_n_pool": 13.475,
+    "mean_null_enlarged": 0.07592592592592592,
+    "mean_null_control_only": 0.0
+  },
+  "model_key": "gemma2_it_9b"
+}

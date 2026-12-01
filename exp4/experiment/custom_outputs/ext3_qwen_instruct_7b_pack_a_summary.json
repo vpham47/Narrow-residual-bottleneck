@@ -1,0 +1,13 @@
+{
+  "model_key": "qwen_instruct_7b",
+  "pack": "pack_a",
+  "n_valid_steering": 40,
+  "mean_cut_size": 3.075,
+  "mean_n_relevant": 16.0,
+  "mincut_break_rate": 1.0,
+  "topimp_break_rate": 0.95,
+  "random_break_rate": 0.25,
+  "mincut_pA_drop": 0.9941380020116537,
+  "topimp_pA_drop": 0.9727662912236228,
+  "random_pA_drop": 0.25848602329055376
+}

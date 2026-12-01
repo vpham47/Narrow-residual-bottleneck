@@ -1,0 +1,125 @@
+{
+  "n_boot": 5000,
+  "by_source": {
+    "GSM8K": {
+      "n_valid": 300,
+      "n_found": 143,
+      "found_rate": 0.4766666666666667,
+      "found_rate_wilson_ci": [
+        0.42080166187431245,
+        0.533121676782833
+      ],
+      "null_primary_mean": 0.09615384615384613,
+      "null_primary_boot_ci": [
+        0.07692307692307691,
+        0.11713286713286711
+      ],
+      "null_strict_mean": 0.0,
+      "null_strict_boot_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "HotpotQA": {
+      "n_valid": 552,
+      "n_found": 278,
+      "found_rate": 0.5036231884057971,
+      "found_rate_wilson_ci": [
+        0.4620328115691888,
+        0.5451634850303608
+      ],
+      "null_primary_mean": 0.039568345323741,
+      "null_primary_boot_ci": [
+        0.03207434052757793,
+        0.04766187050359711
+      ],
+      "null_strict_mean": 0.0,
+      "null_strict_boot_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "NQ-long": {
+      "n_valid": 80,
+      "n_found": 65,
+      "found_rate": 0.8125,
+      "found_rate_wilson_ci": [
+        0.7134167737100688,
+        0.8829468953302267
+      ],
+      "null_primary_mean": 0.0051282051282051265,
+      "null_primary_boot_ci": [
+        0.0012820512820512816,
+        0.010256410256410253
+      ],
+      "null_strict_mean": 0.0,
+      "null_strict_boot_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "Pythia": {
+      "n_valid": 85,
+      "n_found": 27,
+      "found_rate": 0.3176470588235294,
+      "found_rate_wilson_ci": [
+        0.22840200977154712,
+        0.422661801972401
+      ],
+      "null_primary_mean": 0.0,
+      "null_primary_boot_ci": [
+        0.0,
+        0.0
+      ],
+      "null_strict_mean": 0.0,
+      "null_strict_boot_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "SQuAD": {
+      "n_valid": 480,
+      "n_found": 358,
+      "found_rate": 0.7458333333333333,
+      "found_rate_wilson_ci": [
+        0.7050373850170097,
+        0.782725694598412
+      ],
+      "null_primary_mean": 0.08193668528864058,
+      "null_primary_boot_ci": [
+        0.06564245810055865,
+        0.09962756052141525
+      ],
+      "null_strict_mean": 0.0,
+      "null_strict_boot_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "Synthetic": {
+      "n_valid": 380,
+      "n_found": 376,
+      "found_rate": 0.9894736842105263,
+      "found_rate_wilson_ci": [
+        0.973251011492353,
+        0.9958991192489287
+      ],
+      "null_primary_mean": 0.01351950354609929,
+      "null_primary_boot_ci": [
+        0.0050975177304964535,
+        0.023892952127659562
+      ],
+      "null_strict_mean": 0.0012411347517730497,
+      "null_strict_boot_ci": [
+        0.00026595744680851064,
+        0.0024822695035460985
+      ]
+    }
+  },
+  "pooled_null_primary_mean": 0.04771451483560544,
+  "pooled_null_primary_boot_ci": [
+    0.04121859128575246,
+    0.05453120823309274
+  ],
+  "pooled_n_found_cases": 1247
+}

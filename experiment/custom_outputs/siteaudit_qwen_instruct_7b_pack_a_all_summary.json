@@ -1,0 +1,34 @@
+{
+  "model_key": "qwen_instruct_7b",
+  "pack": "pack_a",
+  "families": "all",
+  "n_valid": 24,
+  "block_input_residual": {
+    "cut_found": 0.8333333333333334,
+    "narrow": 0.7916666666666666,
+    "mean_size": 2.05,
+    "null": 0.0125,
+    "true_null_ratio": 66.66666666666667
+  },
+  "attention_input": {
+    "cut_found": 0.0,
+    "narrow": 0.0,
+    "mean_size": NaN,
+    "null": NaN,
+    "true_null_ratio": null
+  },
+  "mlp_write_after_norm": {
+    "cut_found": 0.0,
+    "narrow": 0.0,
+    "mean_size": NaN,
+    "null": NaN,
+    "true_null_ratio": null
+  },
+  "post_attention_write_after_norm": {
+    "cut_found": 0.0,
+    "narrow": 0.0,
+    "mean_size": NaN,
+    "null": NaN,
+    "true_null_ratio": null
+  }
+}

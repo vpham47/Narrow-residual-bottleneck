@@ -1,0 +1,14 @@
+{
+  "family": "Qwen3",
+  "scales": "8B vs 14B (both packs)",
+  "beta_per_doubling": -0.0464,
+  "cluster_robust_se": 0.1549,
+  "t": -0.3,
+  "p_value": 0.765124,
+  "n_matched_prompts": 80,
+  "n_obs": 160,
+  "mean_size_by_scale": {
+    "8.0": 2.663,
+    "14.0": 2.625
+  }
+}

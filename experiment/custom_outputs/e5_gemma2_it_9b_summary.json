@@ -1,0 +1,93 @@
+{
+  "model_key": "gemma2_it_9b",
+  "model_family": "Gemma2",
+  "parameter_scale": "9B",
+  "shard0": {
+    "n_seen": 400,
+    "n_valid_all3_methods": 19,
+    "per_method": {
+      "lengthmatched": {
+        "n_valid": 76,
+        "cut_found_rate": 0.6973684210526315,
+        "mean_cut_size": 1.5660377358490567,
+        "mean_null_enlarged": 0.05157232704402517,
+        "mean_null_control_only": 0.0
+      },
+      "random": {
+        "n_valid": 60,
+        "cut_found_rate": 0.65,
+        "mean_cut_size": 1.4871794871794872,
+        "mean_null_enlarged": 0.041025641025641026,
+        "mean_null_control_only": 0.0
+      },
+      "nearmiss": {
+        "n_valid": 88,
+        "cut_found_rate": 0.5568181818181818,
+        "mean_cut_size": 1.653061224489796,
+        "mean_null_enlarged": 0.02312925170068027,
+        "mean_null_control_only": 0.0
+      }
+    },
+    "overlap": {
+      "lengthmatched_vs_random": {
+        "n_pairs": 19,
+        "mean_jaccard": 0.8947368421052632,
+        "mean_abs_size_diff": 0.2631578947368421
+      },
+      "lengthmatched_vs_nearmiss": {
+        "n_pairs": 19,
+        "mean_jaccard": 0.8201754385964911,
+        "mean_abs_size_diff": 0.42105263157894735
+      },
+      "random_vs_nearmiss": {
+        "n_pairs": 19,
+        "mean_jaccard": 0.8991228070175438,
+        "mean_abs_size_diff": 0.2631578947368421
+      }
+    }
+  },
+  "shard1": {
+    "n_seen": 400,
+    "n_valid_all3_methods": 12,
+    "per_method": {
+      "lengthmatched": {
+        "n_valid": 69,
+        "cut_found_rate": 0.5507246376811594,
+        "mean_cut_size": 1.368421052631579,
+        "mean_null_enlarged": 0.028070175438596492,
+        "mean_null_control_only": 0.0
+      },
+      "random": {
+        "n_valid": 56,
+        "cut_found_rate": 0.4642857142857143,
+        "mean_cut_size": 1.4615384615384615,
+        "mean_null_enlarged": 0.08461538461538462,
+        "mean_null_control_only": 0.0
+      },
+      "nearmiss": {
+        "n_valid": 86,
+        "cut_found_rate": 0.38372093023255816,
+        "mean_cut_size": 1.696969696969697,
+        "mean_null_enlarged": 0.030303030303030304,
+        "mean_null_control_only": 0.0
+      }
+    },
+    "overlap": {
+      "lengthmatched_vs_random": {
+        "n_pairs": 12,
+        "mean_jaccard": 0.9583333333333334,
+        "mean_abs_size_diff": 0.08333333333333333
+      },
+      "lengthmatched_vs_nearmiss": {
+        "n_pairs": 12,
+        "mean_jaccard": 0.7916666666666666,
+        "mean_abs_size_diff": 0.4166666666666667
+      },
+      "random_vs_nearmiss": {
+        "n_pairs": 12,
+        "mean_jaccard": 0.8333333333333334,
+        "mean_abs_size_diff": 0.3333333333333333
+      }
+    }
+  }
+}

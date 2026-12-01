@@ -1,0 +1,68 @@
+{
+  "restore": {
+    "qwen_instruct_7b": {
+      "tau_hat": 0.7321500000000001,
+      "ci_lo": 0.7321500000000001,
+      "ci_hi": 0.7321500000000001,
+      "report_string": "0.73 [0.73, 0.73]",
+      "n_cases": 20,
+      "n_layers": 27,
+      "layer_frac_range": [
+        0.0357,
+        0.9643
+      ]
+    },
+    "gemma2_it_9b": {
+      "tau_hat": 0.75,
+      "ci_lo": 0.75,
+      "ci_hi": 0.75,
+      "report_string": "0.75 [0.75, 0.75]",
+      "n_cases": 20,
+      "n_layers": 41,
+      "layer_frac_range": [
+        0.0238,
+        0.9762
+      ]
+    },
+    "invariance_test": {
+      "diff_hat": -0.01784999999999992,
+      "ci_lo": -0.01784999999999992,
+      "ci_hi": -0.01784999999999992,
+      "invariant_at_95pct": false,
+      "verdict": "differs by normalized depth (CI excludes 0)"
+    }
+  },
+  "ablate": {
+    "qwen_instruct_7b": {
+      "tau_hat": 0.7678499999999999,
+      "ci_lo": 0.7321500000000001,
+      "ci_hi": 0.7678499999999999,
+      "report_string": "0.77 [0.73, 0.77]",
+      "n_cases": 20,
+      "n_layers": 27,
+      "layer_frac_range": [
+        0.0357,
+        0.9643
+      ]
+    },
+    "gemma2_it_9b": {
+      "tau_hat": 0.7738,
+      "ci_lo": 0.75,
+      "ci_hi": 0.7976,
+      "report_string": "0.77 [0.75, 0.80]",
+      "n_cases": 20,
+      "n_layers": 41,
+      "layer_frac_range": [
+        0.0238,
+        0.9762
+      ]
+    },
+    "invariance_test": {
+      "diff_hat": -0.005950000000000122,
+      "ci_lo": -0.041649999999999965,
+      "ci_hi": 0.01784999999999992,
+      "invariant_at_95pct": true,
+      "verdict": "common normalized depth (CI contains 0)"
+    }
+  }
+}

@@ -1,0 +1,140 @@
+[
+  {
+    "architecture": {
+      "model_key": "qwen_instruct_7b",
+      "model_type": "qwen2",
+      "num_layers": 28,
+      "hidden_size": 3584,
+      "block_submodules": [
+        "self_attn",
+        "mlp",
+        "input_layernorm",
+        "post_attention_layernorm"
+      ],
+      "block_norm_modules": {
+        "input_layernorm": "Qwen2RMSNorm",
+        "post_attention_layernorm": "Qwen2RMSNorm"
+      },
+      "final_norm": "norm:Qwen2RMSNorm",
+      "norm_placement": {
+        "forward_available": true,
+        "uses_input_layernorm": true,
+        "uses_post_attention_layernorm": true,
+        "uses_pre_feedforward_layernorm": false,
+        "uses_post_feedforward_layernorm": false,
+        "norm_style": "pre_norm",
+        "post_attn_ln_applied_to": "residual_before_mlp"
+      },
+      "has_qk_norm": false
+    },
+    "patch_site_validation": {
+      "model_key": "qwen_instruct_7b",
+      "patch_layer_index": 14,
+      "hidden_states_dtype": "torch.bfloat16",
+      "hidden_states_device": "cuda:0",
+      "pre_hook_input_shape": [
+        14,
+        3584
+      ],
+      "max_abs_diff_hs_vs_prehook": 0.0,
+      "mean_abs_diff": 0.0,
+      "relative_diff": 0.0,
+      "patch_site_valid": true,
+      "interpretation": "hidden_states[L] IS the block-L input (this method pre-hook patch site is consistent)"
+    }
+  },
+  {
+    "architecture": {
+      "model_key": "gemma2_it_9b",
+      "model_type": "gemma2",
+      "num_layers": 42,
+      "hidden_size": 3584,
+      "block_submodules": [
+        "self_attn",
+        "mlp",
+        "input_layernorm",
+        "post_attention_layernorm",
+        "pre_feedforward_layernorm",
+        "post_feedforward_layernorm"
+      ],
+      "block_norm_modules": {
+        "input_layernorm": "Gemma2RMSNorm",
+        "post_attention_layernorm": "Gemma2RMSNorm",
+        "pre_feedforward_layernorm": "Gemma2RMSNorm",
+        "post_feedforward_layernorm": "Gemma2RMSNorm"
+      },
+      "final_norm": "norm:Gemma2RMSNorm",
+      "norm_placement": {
+        "forward_available": true,
+        "uses_input_layernorm": true,
+        "uses_post_attention_layernorm": true,
+        "uses_pre_feedforward_layernorm": true,
+        "uses_post_feedforward_layernorm": true,
+        "norm_style": "sandwich_norm",
+        "post_attn_ln_applied_to": "residual_before_mlp"
+      },
+      "has_qk_norm": false
+    },
+    "patch_site_validation": {
+      "model_key": "gemma2_it_9b",
+      "patch_layer_index": 21,
+      "hidden_states_dtype": "torch.bfloat16",
+      "hidden_states_device": "cuda:0",
+      "pre_hook_input_shape": [
+        17,
+        3584
+      ],
+      "max_abs_diff_hs_vs_prehook": 0.0,
+      "mean_abs_diff": 0.0,
+      "relative_diff": 0.0,
+      "patch_site_valid": true,
+      "interpretation": "hidden_states[L] IS the block-L input (this method pre-hook patch site is consistent)"
+    }
+  },
+  {
+    "architecture": {
+      "model_key": "olmo2_it_7b",
+      "model_type": "olmo2",
+      "num_layers": 32,
+      "hidden_size": 4096,
+      "block_submodules": [
+        "self_attn",
+        "mlp",
+        "post_attention_layernorm",
+        "post_feedforward_layernorm"
+      ],
+      "block_norm_modules": {
+        "post_attention_layernorm": "Olmo2RMSNorm",
+        "post_feedforward_layernorm": "Olmo2RMSNorm",
+        "self_attn.q_norm": "Olmo2RMSNorm",
+        "self_attn.k_norm": "Olmo2RMSNorm"
+      },
+      "final_norm": "norm:Olmo2RMSNorm",
+      "norm_placement": {
+        "forward_available": true,
+        "uses_input_layernorm": false,
+        "uses_post_attention_layernorm": true,
+        "uses_pre_feedforward_layernorm": false,
+        "uses_post_feedforward_layernorm": true,
+        "norm_style": "pure_post_norm",
+        "post_attn_ln_applied_to": "attn_output_before_residual_add"
+      },
+      "has_qk_norm": true
+    },
+    "patch_site_validation": {
+      "model_key": "olmo2_it_7b",
+      "patch_layer_index": 16,
+      "hidden_states_dtype": "torch.bfloat16",
+      "hidden_states_device": "cuda:0",
+      "pre_hook_input_shape": [
+        14,
+        4096
+      ],
+      "max_abs_diff_hs_vs_prehook": 0.0,
+      "mean_abs_diff": 0.0,
+      "relative_diff": 0.0,
+      "patch_site_valid": true,
+      "interpretation": "hidden_states[L] IS the block-L input (this method pre-hook patch site is consistent)"
+    }
+  }
+]

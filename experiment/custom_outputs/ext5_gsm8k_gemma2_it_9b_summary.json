@@ -1,0 +1,28 @@
+{
+  "task": "gsm8k",
+  "model_key": "gemma2_it_9b",
+  "shard0": {
+    "n_seen": 640,
+    "n_clean_correct": 135,
+    "n_valid": 30,
+    "cut_found_rate": 0.5333333333333333,
+    "narrow_rate": 0.5333333333333333,
+    "mean_cut_size": 1.6875,
+    "mean_n_ev": 1.8333333333333333,
+    "mean_n_pool": 9.366666666666667,
+    "mean_null_enlarged": 0.13020833333333331,
+    "mean_null_control_only": 0.0
+  },
+  "shard1": {
+    "n_seen": 643,
+    "n_clean_correct": 137,
+    "n_valid": 30,
+    "cut_found_rate": 0.4,
+    "narrow_rate": 0.4,
+    "mean_cut_size": 1.8333333333333333,
+    "mean_n_ev": 2.1,
+    "mean_n_pool": 10.0,
+    "mean_null_enlarged": 0.08333333333333333,
+    "mean_null_control_only": 0.0
+  }
+}

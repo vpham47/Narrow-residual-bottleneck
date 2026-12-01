@@ -1,0 +1,23 @@
+{
+  "shard0": {
+    "n_seen": 320,
+    "n_clean_correct": 90,
+    "n_valid": 80,
+    "cut_found_rate": 0.8,
+    "narrow_rate": 0.775,
+    "mean_cut_size": 1.359375,
+    "mean_n_ev": 2.6,
+    "mean_null": 0.5921875
+  },
+  "shard1": {
+    "n_seen": 364,
+    "n_clean_correct": 89,
+    "n_valid": 80,
+    "cut_found_rate": 0.775,
+    "narrow_rate": 0.725,
+    "mean_cut_size": 1.435483870967742,
+    "mean_n_ev": 2.4375,
+    "mean_null": 0.6564516129032257
+  },
+  "model_key": "qwen_instruct_14b"
+}

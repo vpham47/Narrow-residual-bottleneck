@@ -1,0 +1,19 @@
+{
+  "model_key": "qwen_instruct_7b",
+  "model_family": "Qwen2.5",
+  "parameter_scale": "7B",
+  "pack": "pack_b",
+  "band_lo": 14,
+  "band_hi": 27,
+  "n_heads": 28,
+  "head_dim": 128,
+  "n_cases": 39,
+  "n_valid": 30,
+  "clean_accuracy": 1.0,
+  "head_cut_found_rate": 0.9333333333333333,
+  "mean_head_cut_size": 5.035714285714286,
+  "narrow_rate": 0.0,
+  "keyhead_topk_qualify_rate": 0.17857142857142858,
+  "random_head_null_rate": 0.0,
+  "n_found": 28
+}

@@ -1,0 +1,12 @@
+# Core dependencies for the minimal-causal-cut experiments.
+# Versions are those used for the reported results; nearby versions should work.
+torch>=2.4
+transformers>=4.44
+datasets>=2.20
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.7
+pyyaml>=6.0
+accelerate>=0.30
+bitsandbytes>=0.43  # optional: only needed for --load-in-8bit (e.g. the Gemma2-27B cell in run_e2.sh)

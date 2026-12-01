@@ -1,0 +1,28 @@
+{
+  "task": "hotpot",
+  "model_key": "mistral_nemo_it",
+  "shard0": {
+    "n_seen": 489,
+    "n_clean_correct": 137,
+    "n_valid": 50,
+    "cut_found_rate": 0.22,
+    "narrow_rate": 0.2,
+    "mean_cut_size": 1.6363636363636365,
+    "mean_n_ev": 2.88,
+    "mean_n_pool": 18.24,
+    "mean_null_enlarged": 0.053030303030303025,
+    "mean_null_control_only": 0.0
+  },
+  "shard1": {
+    "n_seen": 331,
+    "n_clean_correct": 114,
+    "n_valid": 50,
+    "cut_found_rate": 0.18,
+    "narrow_rate": 0.18,
+    "mean_cut_size": 1.4444444444444444,
+    "mean_n_ev": 3.08,
+    "mean_n_pool": 18.44,
+    "mean_null_enlarged": 0.027777777777777776,
+    "mean_null_control_only": 0.0
+  }
+}

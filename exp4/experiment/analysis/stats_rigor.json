@@ -1,0 +1,357 @@
+{
+  "scaling_law": {
+    "all_cells": {
+      "n_cells": 13,
+      "pearson_r": 0.0063,
+      "boot_ci95": [
+        -0.5981,
+        0.5956
+      ],
+      "fisher_ci95": [
+        -0.5466,
+        0.5553
+      ],
+      "perm_p": 0.984,
+      "spearman_rho": 0.1816,
+      "spearman_p": 0.55274,
+      "cells": [
+        "Qwen2.5-1.5B/a",
+        "Qwen2.5-1.5B/b",
+        "Qwen2.5-3B/a",
+        "Qwen2.5-3B/b",
+        "Qwen2.5-7B/a",
+        "Qwen2.5-7B/b",
+        "Qwen2.5-14B/a",
+        "Qwen2.5-14B/b",
+        "Gemma2-9B/a",
+        "Qwen3-8B/a",
+        "Mistral-7B/a",
+        "Llama3.2-3B/a",
+        "Gemma3-4B/a"
+      ]
+    },
+    "capable_cells": {
+      "n_cells": 5,
+      "pearson_r": -0.5345,
+      "boot_ci95": [
+        -1.0,
+        0.337
+      ],
+      "fisher_ci95": [
+        -0.9628,
+        0.6582
+      ],
+      "perm_p": 0.28544,
+      "spearman_rho": -0.9,
+      "spearman_p": 0.03739,
+      "cells": [
+        "Qwen2.5-7B/a",
+        "Qwen2.5-7B/b",
+        "Qwen2.5-14B/a",
+        "Qwen2.5-14B/b",
+        "Qwen3-8B/a"
+      ]
+    }
+  },
+  "within_prompt_fixed_effect": {
+    "model": "cut_size ~ log2(scale) + prompt_FE (Qwen2.5 ladder)",
+    "beta_per_doubling": -0.4023,
+    "cluster_robust_se": 0.132,
+    "t": -3.048,
+    "p_value": 0.00272,
+    "dof_clusters": 152,
+    "n_obs": 380,
+    "n_matched_prompts": 153
+  },
+  "threshold_sensitivity": {
+    "grid": [
+      {
+        "threshold": 0.6,
+        "cut_found_rate": 0.8341,
+        "cut_found_ci": [
+          0.8036,
+          0.8607
+        ],
+        "mean_cut_size": 2.508,
+        "narrow_rate": 0.779,
+        "n_valid": 651
+      },
+      {
+        "threshold": 0.7,
+        "cut_found_rate": 0.8341,
+        "cut_found_ci": [
+          0.8036,
+          0.8607
+        ],
+        "mean_cut_size": 2.508,
+        "narrow_rate": 0.779,
+        "n_valid": 651
+      },
+      {
+        "threshold": 0.75,
+        "cut_found_rate": 0.8341,
+        "cut_found_ci": [
+          0.8036,
+          0.8607
+        ],
+        "mean_cut_size": 2.508,
+        "narrow_rate": 0.779,
+        "n_valid": 651
+      },
+      {
+        "threshold": 0.8,
+        "cut_found_rate": 0.8341,
+        "cut_found_ci": [
+          0.8036,
+          0.8607
+        ],
+        "mean_cut_size": 2.508,
+        "narrow_rate": 0.779,
+        "n_valid": 651
+      },
+      {
+        "threshold": 0.85,
+        "cut_found_rate": 0.7711,
+        "cut_found_ci": [
+          0.7373,
+          0.8017
+        ],
+        "mean_cut_size": 2.386,
+        "narrow_rate": 0.8167,
+        "n_valid": 651
+      },
+      {
+        "threshold": 0.9,
+        "cut_found_rate": 0.7081,
+        "cut_found_ci": [
+          0.6721,
+          0.7418
+        ],
+        "mean_cut_size": 2.334,
+        "narrow_rate": 0.8373,
+        "n_valid": 651
+      }
+    ],
+    "note": "pooled over all scaling cells; monotone trend => claim not an artifact of the 0.8 knob"
+  },
+  "null_resolution": {
+    "n_cases": 543,
+    "mean_null_rate": 0.01243,
+    "null_rate_sd": 0.08247,
+    "null_rate_ci95": [
+      0.00549,
+      0.01937
+    ],
+    "note": "per-case null draws n_null in {10,12}; per-case floor resolution ~1/n_null~0.08-0.10, but AGGREGATE over these cases gives the tight CI above"
+  },
+  "cell_table": [
+    {
+      "cell": "Qwen2.5-1.5B/a",
+      "family": "Qwen2.5",
+      "scale": 1.5,
+      "clean_acc": 0.4,
+      "n_valid": 27,
+      "n_found": 22,
+      "cut_found_rate": 0.8148148148,
+      "cut_found_ci": [
+        0.6330094349,
+        0.9181941343
+      ],
+      "mean_cut_size": 4.0909090909,
+      "cut_size_sd": 3.6892261533,
+      "narrow_rate": 0.4545454545
+    },
+    {
+      "cell": "Qwen2.5-1.5B/b",
+      "family": "Qwen2.5",
+      "scale": 1.5,
+      "clean_acc": 0.3458333333,
+      "n_valid": 28,
+      "n_found": 18,
+      "cut_found_rate": 0.6428571429,
+      "cut_found_ci": [
+        0.4582997758,
+        0.7929438803
+      ],
+      "mean_cut_size": 3.2222222222,
+      "cut_size_sd": 1.8647048514,
+      "narrow_rate": 0.4444444444
+    },
+    {
+      "cell": "Qwen2.5-3B/a",
+      "family": "Qwen2.5",
+      "scale": 3.0,
+      "clean_acc": 0.3364485981,
+      "n_valid": 60,
+      "n_found": 47,
+      "cut_found_rate": 0.7833333333,
+      "cut_found_ci": [
+        0.6637973165,
+        0.8687707895
+      ],
+      "mean_cut_size": 2.2127659574,
+      "cut_size_sd": 1.9329653972,
+      "narrow_rate": 0.7234042553
+    },
+    {
+      "cell": "Qwen2.5-3B/b",
+      "family": "Qwen2.5",
+      "scale": 3.0,
+      "clean_acc": 0.352173913,
+      "n_valid": 60,
+      "n_found": 41,
+      "cut_found_rate": 0.6833333333,
+      "cut_found_ci": [
+        0.5576599506,
+        0.7869429416
+      ],
+      "mean_cut_size": 2.2195121951,
+      "cut_size_sd": 0.8518273042,
+      "narrow_rate": 0.756097561
+    },
+    {
+      "cell": "Qwen2.5-7B/a",
+      "family": "Qwen2.5",
+      "scale": 7.0,
+      "clean_acc": 0.7891891892,
+      "n_valid": 100,
+      "n_found": 100,
+      "cut_found_rate": 1.0,
+      "cut_found_ci": [
+        0.9630051925,
+        1.0
+      ],
+      "mean_cut_size": 2.56,
+      "cut_size_sd": 2.2932487652,
+      "narrow_rate": 0.9
+    },
+    {
+      "cell": "Qwen2.5-7B/b",
+      "family": "Qwen2.5",
+      "scale": 7.0,
+      "clean_acc": 0.8756476684,
+      "n_valid": 100,
+      "n_found": 100,
+      "cut_found_rate": 1.0,
+      "cut_found_ci": [
+        0.9630051925,
+        1.0
+      ],
+      "mean_cut_size": 2.4,
+      "cut_size_sd": 1.7695516752,
+      "narrow_rate": 0.86
+    },
+    {
+      "cell": "Qwen2.5-14B/a",
+      "family": "Qwen2.5",
+      "scale": 14.0,
+      "clean_acc": 0.9328358209,
+      "n_valid": 60,
+      "n_found": 60,
+      "cut_found_rate": 1.0,
+      "cut_found_ci": [
+        0.9398260695,
+        1.0
+      ],
+      "mean_cut_size": 2.0,
+      "cut_size_sd": 0.0,
+      "narrow_rate": 1.0
+    },
+    {
+      "cell": "Qwen2.5-14B/b",
+      "family": "Qwen2.5",
+      "scale": 14.0,
+      "clean_acc": 0.9197080292,
+      "n_valid": 60,
+      "n_found": 60,
+      "cut_found_rate": 1.0,
+      "cut_found_ci": [
+        0.9398260695,
+        1.0
+      ],
+      "mean_cut_size": 2.3833333333,
+      "cut_size_sd": 1.7378309749,
+      "narrow_rate": 0.95
+    },
+    {
+      "cell": "Gemma2-9B/a",
+      "family": "Gemma2",
+      "scale": 9.0,
+      "clean_acc": 0.6477987421,
+      "n_valid": 60,
+      "n_found": 56,
+      "cut_found_rate": 0.9333333333,
+      "cut_found_ci": [
+        0.8407442011,
+        0.9737717259
+      ],
+      "mean_cut_size": 2.625,
+      "cut_size_sd": 1.2144957801,
+      "narrow_rate": 0.6964285714
+    },
+    {
+      "cell": "Qwen3-8B/a",
+      "family": "Qwen3",
+      "scale": 8.0,
+      "clean_acc": 0.8658536585,
+      "n_valid": 24,
+      "n_found": 24,
+      "cut_found_rate": 1.0,
+      "cut_found_ci": [
+        0.8620194242,
+        1.0
+      ],
+      "mean_cut_size": 3.0,
+      "cut_size_sd": 0.0,
+      "narrow_rate": 0.0
+    },
+    {
+      "cell": "Mistral-7B/a",
+      "family": "Mistral",
+      "scale": 7.0,
+      "clean_acc": 0.5045045045,
+      "n_valid": 24,
+      "n_found": 11,
+      "cut_found_rate": 0.4583333333,
+      "cut_found_ci": [
+        0.2789105835,
+        0.6492544645
+      ],
+      "mean_cut_size": 3.1818181818,
+      "cut_size_sd": 1.3280197151,
+      "narrow_rate": 0.3636363636
+    },
+    {
+      "cell": "Llama3.2-3B/a",
+      "family": "Llama3.2",
+      "scale": 3.0,
+      "clean_acc": 0.2831325301,
+      "n_valid": 24,
+      "n_found": 1,
+      "cut_found_rate": 0.0416666667,
+      "cut_found_ci": [
+        0.0073932654,
+        0.2024222625
+      ],
+      "mean_cut_size": 2.0,
+      "cut_size_sd": null,
+      "narrow_rate": 1.0
+    },
+    {
+      "cell": "Gemma3-4B/a",
+      "family": "Gemma3",
+      "scale": 4.0,
+      "clean_acc": 0.3048128342,
+      "n_valid": 24,
+      "n_found": 3,
+      "cut_found_rate": 0.125,
+      "cut_found_ci": [
+        0.0434425504,
+        0.3100428815
+      ],
+      "mean_cut_size": 1.3333333333,
+      "cut_size_sd": 0.5773502692,
+      "narrow_rate": 1.0
+    }
+  ]
+}

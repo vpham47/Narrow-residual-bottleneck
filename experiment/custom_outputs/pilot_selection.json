@@ -1,0 +1,8 @@
+{
+  "qwen_instruct_1_5b": {
+    "selected_layer": "half"
+  },
+  "qwen_instruct_3b": {
+    "selected_layer": "half"
+  }
+}

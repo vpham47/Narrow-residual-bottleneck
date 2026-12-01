@@ -1,0 +1,25 @@
+{
+  "family": "Llama3.x (1B/3B=Llama-3.2, 8B=Llama-3.1)",
+  "scales_available": [],
+  "cells_missing": [
+    "llamaladder_llama32_it_1b_pack_a_cases.csv",
+    "llamaladder_llama32_it_1b_pack_b_cases.csv",
+    "llamaladder_llama32_it_3b_pack_a_cases.csv",
+    "llamaladder_llama32_it_3b_pack_b_cases.csv",
+    "llamaladder_llama31_it_8b_pack_a_cases.csv",
+    "llamaladder_llama31_it_8b_pack_b_cases.csv"
+  ],
+  "within_prompt_fe": {
+    "note": "no cells available yet"
+  },
+  "naive_cell_mean_cut_size_by_scale": {},
+  "qwen2_5_reference_estimand": {
+    "beta_per_doubling": -0.4023,
+    "cluster_robust_se": 0.132,
+    "t": -3.048,
+    "p_value": 0.00272,
+    "n_obs": 380,
+    "n_matched_prompts": 153
+  },
+  "verdict": null
+}

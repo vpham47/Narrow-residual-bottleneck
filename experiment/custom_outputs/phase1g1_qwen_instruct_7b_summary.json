@@ -1,0 +1,120 @@
+{
+  "pack_a": {
+    "overall": {
+      "n_cases": 240,
+      "n_valid": 155,
+      "clean_accuracy": 0.8375,
+      "valid_case_rate": 0.6458333333333334,
+      "cut_found_rate": 0.9612903225806452,
+      "narrow_cut_rate": 0.9096774193548387,
+      "singleton_cut_rate": 0.01935483870967742,
+      "mean_min_cut_size": 2.033557046979866,
+      "mean_best_joint_score": 0.9832860780387251
+    },
+    "by_family": {
+      "claim_verify": {
+        "n_cases": 60.0,
+        "n_valid": 14.0,
+        "clean_accuracy": 0.38333333333333336,
+        "valid_case_rate": 0.23333333333333334,
+        "cut_found_rate": 0.7142857142857143,
+        "narrow_cut_rate": 0.35714285714285715,
+        "singleton_cut_rate": 0.14285714285714285,
+        "mean_min_cut_size": 2.3,
+        "mean_best_joint_score": 0.9059922810107309
+      },
+      "mode_pick": {
+        "n_cases": 60.0,
+        "n_valid": 43.0,
+        "clean_accuracy": 0.9666666666666667,
+        "valid_case_rate": 0.7166666666666667,
+        "cut_found_rate": 0.9534883720930233,
+        "narrow_cut_rate": 0.9069767441860465,
+        "singleton_cut_rate": 0.0,
+        "mean_min_cut_size": 2.048780487804878,
+        "mean_best_joint_score": 0.9747042540600155
+      },
+      "route_pick": {
+        "n_cases": 60.0,
+        "n_valid": 48.0,
+        "clean_accuracy": 1.0,
+        "valid_case_rate": 0.8,
+        "cut_found_rate": 1.0,
+        "narrow_cut_rate": 0.9791666666666666,
+        "singleton_cut_rate": 0.020833333333333332,
+        "mean_min_cut_size": 2.0,
+        "mean_best_joint_score": 0.9965223591763749
+      },
+      "tool_mode_pick": {
+        "n_cases": 60.0,
+        "n_valid": 50.0,
+        "clean_accuracy": 1.0,
+        "valid_case_rate": 0.8333333333333334,
+        "cut_found_rate": 1.0,
+        "narrow_cut_rate": 1.0,
+        "singleton_cut_rate": 0.0,
+        "mean_min_cut_size": 2.0,
+        "mean_best_joint_score": 0.9996018799361103
+      }
+    }
+  },
+  "pack_b": {
+    "overall": {
+      "n_cases": 240,
+      "n_valid": 147,
+      "clean_accuracy": 0.9,
+      "valid_case_rate": 0.6125,
+      "cut_found_rate": 0.9931972789115646,
+      "narrow_cut_rate": 0.9455782312925171,
+      "singleton_cut_rate": 0.0,
+      "mean_min_cut_size": 2.047945205479452,
+      "mean_best_joint_score": 0.9972383335788128
+    },
+    "by_family": {
+      "claim_verify": {
+        "n_cases": 60.0,
+        "n_valid": 5.0,
+        "clean_accuracy": 0.6166666666666667,
+        "valid_case_rate": 0.08333333333333333,
+        "cut_found_rate": 0.8,
+        "narrow_cut_rate": 0.0,
+        "singleton_cut_rate": 0.0,
+        "mean_min_cut_size": 3.0,
+        "mean_best_joint_score": 0.9425687892009531
+      },
+      "mode_pick": {
+        "n_cases": 60.0,
+        "n_valid": 45.0,
+        "clean_accuracy": 1.0,
+        "valid_case_rate": 0.75,
+        "cut_found_rate": 1.0,
+        "narrow_cut_rate": 1.0,
+        "singleton_cut_rate": 0.0,
+        "mean_min_cut_size": 2.0,
+        "mean_best_joint_score": 0.9993568635234823
+      },
+      "route_pick": {
+        "n_cases": 60.0,
+        "n_valid": 51.0,
+        "clean_accuracy": 0.9833333333333333,
+        "valid_case_rate": 0.85,
+        "cut_found_rate": 1.0,
+        "narrow_cut_rate": 0.9411764705882353,
+        "singleton_cut_rate": 0.0,
+        "mean_min_cut_size": 2.0588235294117645,
+        "mean_best_joint_score": 0.9992886112837428
+      },
+      "tool_mode_pick": {
+        "n_cases": 60.0,
+        "n_valid": 46.0,
+        "clean_accuracy": 1.0,
+        "valid_case_rate": 0.7666666666666667,
+        "cut_found_rate": 1.0,
+        "narrow_cut_rate": 1.0,
+        "singleton_cut_rate": 0.0,
+        "mean_min_cut_size": 2.0,
+        "mean_best_joint_score": 0.9988350664359378
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "cells": [
+    {
+      "cell": "pythia_1_4b/pack_a",
+      "model_key": "pythia_1_4b",
+      "scale_num": 1.4,
+      "clean_accuracy": 0.3416666666666667,
+      "n_valid": 0,
+      "cut_found_rate": NaN,
+      "narrow_cut_rate": NaN,
+      "mean_cut_size": NaN,
+      "null_relevant_qualify_rate": NaN,
+      "null_all_qualify_rate": NaN
+    },
+    {
+      "cell": "pythia_1_4b/pack_b",
+      "model_key": "pythia_1_4b",
+      "scale_num": 1.4,
+      "clean_accuracy": 0.3125,
+      "n_valid": 6,
+      "cut_found_rate": 0.5,
+      "narrow_cut_rate": 0.3333333333333333,
+      "mean_cut_size": 2.3333333333333335,
+      "null_relevant_qualify_rate": 0.0,
+      "null_all_qualify_rate": 0.0
+    },
+    {
+      "cell": "pythia_2_8b/pack_a",
+      "model_key": "pythia_2_8b",
+      "scale_num": 2.8,
+      "clean_accuracy": 0.2916666666666667,
+      "n_valid": 3,
+      "cut_found_rate": 0.0,
+      "narrow_cut_rate": 0.0,
+      "mean_cut_size": NaN,
+      "null_relevant_qualify_rate": NaN,
+      "null_all_qualify_rate": NaN
+    },
+    {
+      "cell": "pythia_2_8b/pack_b",
+      "model_key": "pythia_2_8b",
+      "scale_num": 2.8,
+      "clean_accuracy": 0.25416666666666665,
+      "n_valid": 3,
+      "cut_found_rate": 1.0,
+      "narrow_cut_rate": 0.3333333333333333,
+      "mean_cut_size": 3.3333333333333335,
+      "null_relevant_qualify_rate": 0.0,
+      "null_all_qualify_rate": 0.0
+    },
+    {
+      "cell": "pythia_6_9b/pack_a",
+      "model_key": "pythia_6_9b",
+      "scale_num": 6.9,
+      "clean_accuracy": 0.25,
+      "n_valid": 19,
+      "cut_found_rate": 0.10526315789473684,
+      "narrow_cut_rate": 0.10526315789473684,
+      "mean_cut_size": 2.0,
+      "null_relevant_qualify_rate": 0.0,
+      "null_all_qualify_rate": 0.0
+    },
+    {
+      "cell": "pythia_6_9b/pack_b",
+      "model_key": "pythia_6_9b",
+      "scale_num": 6.9,
+      "clean_accuracy": 0.22083333333333333,
+      "n_valid": 13,
+      "cut_found_rate": 0.3076923076923077,
+      "narrow_cut_rate": 0.3076923076923077,
+      "mean_cut_size": 2.0,
+      "null_relevant_qualify_rate": 0.0,
+      "null_all_qualify_rate": 0.0
+    },
+    {
+      "cell": "pythia_12b/pack_a",
+      "model_key": "pythia_12b",
+      "scale_num": 12.0,
+      "clean_accuracy": 0.4875,
+      "n_valid": 29,
+      "cut_found_rate": 0.4482758620689655,
+      "narrow_cut_rate": 0.20689655172413793,
+      "mean_cut_size": 3.3846153846153846,
+      "null_relevant_qualify_rate": 0.0,
+      "null_all_qualify_rate": 0.0
+    },
+    {
+      "cell": "pythia_12b/pack_b",
+      "model_key": "pythia_12b",
+      "scale_num": 12.0,
+      "clean_accuracy": 0.3416666666666667,
+      "n_valid": 12,
+      "cut_found_rate": 0.16666666666666666,
+      "narrow_cut_rate": 0.0,
+      "mean_cut_size": 3.0,
+      "null_relevant_qualify_rate": 0.0,
+      "null_all_qualify_rate": 0.0
+    }
+  ],
+  "overall": {
+    "n_cells": 8,
+    "n_cells_with_cut": 6,
+    "mean_clean_accuracy": 0.3125,
+    "max_clean_accuracy": 0.4875,
+    "mean_cut_found_rate": 0.36112828490323956,
+    "macro_true_cut_qualify": 0.36112828490323956,
+    "macro_null_relevant": 0.0,
+    "pearson_cutsize_vs_accuracy": 0.6377541291013137,
+    "pearson_cutsize_vs_params": 0.3112282395499166
+  }
+}

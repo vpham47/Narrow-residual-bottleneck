@@ -1,0 +1,118 @@
+{
+  "phase2:qwen_instruct_7b:pack_a": {
+    "n_valid": 100,
+    "n_found": 100,
+    "cut_equals_ground_truth": 87,
+    "cut_contains_ground_truth": 97,
+    "rate_equals": [
+      0.87,
+      0.7901947810519012,
+      0.9224290614158575
+    ],
+    "rate_contains": [
+      0.97,
+      0.915479219195973,
+      0.9897456617765851
+    ],
+    "cut_position_roles": {
+      "selected_value_changed": 100,
+      "selector_changed": 97,
+      "other_value_changed": 7,
+      "other_line_other": 20,
+      "selected_line_other": 18,
+      "selector_line_other": 14
+    }
+  },
+  "phase2:qwen_instruct_7b:pack_b": {
+    "n_valid": 100,
+    "n_found": 100,
+    "cut_equals_ground_truth": 86,
+    "cut_contains_ground_truth": 100,
+    "rate_equals": [
+      0.86,
+      0.7786263961619276,
+      0.914737342455351
+    ],
+    "rate_contains": [
+      1.0,
+      0.9630051925239981,
+      0.9999999999999999
+    ],
+    "cut_position_roles": {
+      "selected_value_changed": 100,
+      "selector_changed": 100,
+      "other_value_changed": 11,
+      "selected_line_other": 12,
+      "other_line_other": 9,
+      "selector_line_other": 8
+    }
+  },
+  "phase3:qwen_instruct_14b:pack_a": {
+    "n_valid": 60,
+    "n_found": 60,
+    "cut_equals_ground_truth": 60,
+    "cut_contains_ground_truth": 60,
+    "rate_equals": [
+      1.0,
+      0.9398260695220669,
+      0.9999999999999999
+    ],
+    "rate_contains": [
+      1.0,
+      0.9398260695220669,
+      0.9999999999999999
+    ],
+    "cut_position_roles": {
+      "selected_value_changed": 60,
+      "selector_changed": 60
+    }
+  },
+  "phase3:qwen_instruct_14b:pack_b": {
+    "n_valid": 60,
+    "n_found": 60,
+    "cut_equals_ground_truth": 57,
+    "cut_contains_ground_truth": 60,
+    "rate_equals": [
+      0.95,
+      0.8629926537490016,
+      0.9828508088208587
+    ],
+    "rate_contains": [
+      1.0,
+      0.9398260695220669,
+      0.9999999999999999
+    ],
+    "cut_position_roles": {
+      "selected_value_changed": 60,
+      "selector_changed": 60,
+      "other_line_other": 10,
+      "other_value_changed": 2,
+      "selected_line_other": 5,
+      "selector_line_other": 6
+    }
+  },
+  "phase3:gemma2_it_9b:pack_a": {
+    "n_valid": 60,
+    "n_found": 56,
+    "cut_equals_ground_truth": 38,
+    "cut_contains_ground_truth": 55,
+    "rate_equals": [
+      0.6785714285714286,
+      0.548223941560039,
+      0.7859917211227772
+    ],
+    "rate_contains": [
+      0.9821428571428571,
+      0.9055414182080672,
+      0.9968408710355361
+    ],
+    "cut_position_roles": {
+      "other_value_changed": 11,
+      "selected_value_changed": 56,
+      "selector_changed": 55,
+      "selector_line_other": 15,
+      "selected_line_other": 6,
+      "other_line_other": 4
+    }
+  }
+}

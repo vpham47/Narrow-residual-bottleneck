@@ -1,0 +1,103 @@
+{
+  "available_scales": [
+    1.5,
+    3.0,
+    7.0,
+    14.0
+  ],
+  "missing_files": [],
+  "full_ladder_sanity_gate": {
+    "fe": {
+      "beta_per_doubling": -0.2429,
+      "cluster_robust_se": 0.0791,
+      "t": -3.07,
+      "p_value": 0.002294,
+      "dof_clusters": 389,
+      "n_matched_prompts": 390,
+      "n_obs": 951,
+      "matched_pair_sign_rate": {
+        "n_pairs": 755,
+        "narrowing_pairs": 157,
+        "widening_pairs": 115,
+        "tied_pairs": 483,
+        "narrowing_rate": 0.2079
+      }
+    },
+    "checks": {
+      "beta_close_to_-0.24": true,
+      "se_close_to_0.079": true,
+      "clusters_390": true,
+      "nobs_951": true
+    },
+    "passed": true
+  },
+  "subsets": {
+    "A_3_7_14B": {
+      "scales": [
+        3.0,
+        7.0,
+        14.0
+      ],
+      "fe": {
+        "beta_per_doubling": -0.0884,
+        "cluster_robust_se": 0.0749,
+        "t": -1.181,
+        "p_value": 0.238442,
+        "dof_clusters": 385,
+        "n_matched_prompts": 386,
+        "n_obs": 884,
+        "matched_pair_sign_rate": {
+          "n_pairs": 610,
+          "narrowing_pairs": 96,
+          "widening_pairs": 82,
+          "tied_pairs": 432,
+          "narrowing_rate": 0.1574
+        }
+      }
+    },
+    "B_7_14B": {
+      "scales": [
+        7.0,
+        14.0
+      ],
+      "fe": {
+        "beta_per_doubling": -0.1412,
+        "cluster_robust_se": 0.1076,
+        "t": -1.313,
+        "p_value": 0.190172,
+        "dof_clusters": 353,
+        "n_matched_prompts": 354,
+        "n_obs": 708,
+        "matched_pair_sign_rate": {
+          "n_pairs": 354,
+          "narrowing_pairs": 29,
+          "widening_pairs": 13,
+          "tied_pairs": 312,
+          "narrowing_rate": 0.0819
+        }
+      }
+    },
+    "C_1p5_3B": {
+      "scales": [
+        1.5,
+        3.0
+      ],
+      "fe": {
+        "beta_per_doubling": -0.9063,
+        "cluster_robust_se": 0.4075,
+        "t": -2.224,
+        "p_value": 0.033568,
+        "dof_clusters": 31,
+        "n_matched_prompts": 32,
+        "n_obs": 64,
+        "matched_pair_sign_rate": {
+          "n_pairs": 32,
+          "narrowing_pairs": 14,
+          "widening_pairs": 6,
+          "tied_pairs": 12,
+          "narrowing_rate": 0.4375
+        }
+      }
+    }
+  }
+}

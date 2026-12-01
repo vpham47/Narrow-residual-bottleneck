@@ -1,0 +1,12 @@
+{
+  "model_key": "qwen_instruct_7b",
+  "dataset": "squad_validation_MC",
+  "n_items_seen": 164,
+  "n_clean_correct": 74,
+  "n_valid": 40,
+  "cut_found_rate": 0.15,
+  "narrow_rate": 0.025,
+  "mean_cut_size": 3.5,
+  "mean_evidence_pos": 5.2,
+  "mean_null": 0.20833333333333334
+}

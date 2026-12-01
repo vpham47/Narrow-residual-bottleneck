@@ -1,0 +1,201 @@
+{
+  "scale_pair": [
+    3.0,
+    7.0
+  ],
+  "target": 100,
+  "cells_used": [
+    [
+      "phase2",
+      3.0,
+      "pack_a"
+    ],
+    [
+      "phase2",
+      3.0,
+      "pack_b"
+    ],
+    [
+      "phase2",
+      7.0,
+      "pack_a"
+    ],
+    [
+      "phase2",
+      7.0,
+      "pack_b"
+    ],
+    [
+      "phase2ext",
+      3.0,
+      "pack_a"
+    ],
+    [
+      "phase2ext",
+      3.0,
+      "pack_b"
+    ],
+    [
+      "phase2ext",
+      7.0,
+      "pack_a"
+    ],
+    [
+      "phase2ext",
+      7.0,
+      "pack_b"
+    ]
+  ],
+  "missing_files": [],
+  "baseline_fit_ranks_1_120": {
+    "fe": {
+      "beta_per_doubling": -0.1023,
+      "cluster_robust_se": 0.1254,
+      "t": -0.816,
+      "p_value": 0.416116,
+      "dof_clusters": 143,
+      "n_matched_prompts": 144,
+      "n_obs": 288,
+      "covariate_controlled": null,
+      "matched_pair_sign_rate": {
+        "n_pairs": 144,
+        "narrowing_pairs": 37,
+        "widening_pairs": 38,
+        "tied_pairs": 69,
+        "narrowing_rate": 0.2569
+      }
+    }
+  },
+  "current_pool": {
+    "matched_pairs_achieved": 144,
+    "target": 100,
+    "target_met": true,
+    "fe": {
+      "beta_per_doubling": -0.1023,
+      "cluster_robust_se": 0.1254,
+      "t": -0.816,
+      "p_value": 0.416116,
+      "dof_clusters": 143,
+      "n_matched_prompts": 144,
+      "n_obs": 288,
+      "covariate_controlled": null,
+      "matched_pair_sign_rate": {
+        "n_pairs": 144,
+        "narrowing_pairs": 37,
+        "widening_pairs": 38,
+        "tied_pairs": 69,
+        "narrowing_rate": 0.2569
+      }
+    }
+  },
+  "selection_check": {
+    "covariate_used": "harm",
+    "cut_size_vs_covariate_per_scale": {
+      "3.0": {
+        "beta": -0.9499,
+        "se": 0.4761,
+        "t": -1.995,
+        "p": 0.047458,
+        "n": 190
+      },
+      "7.0": {
+        "beta": -2.0958,
+        "se": 1.5391,
+        "t": -1.362,
+        "p": 0.173999,
+        "n": 440
+      }
+    },
+    "crossing_slope_difficulty_controlled": {
+      "beta_per_doubling": 0.2005,
+      "cluster_robust_se": 0.2234,
+      "t": 0.898,
+      "p_value": 0.370912,
+      "dof_clusters": 143,
+      "n_matched_prompts": 144,
+      "n_obs": 288,
+      "covariate_controlled": "harm",
+      "matched_pair_sign_rate": {
+        "n_pairs": 144,
+        "narrowing_pairs": 37,
+        "widening_pairs": 38,
+        "tied_pairs": 69,
+        "narrowing_rate": 0.2569
+      }
+    }
+  },
+  "per_scale_admission_stats": {
+    "3.0": {
+      "n_attempted": 924,
+      "n_admissible": 282,
+      "admission_rate": 0.3052,
+      "clean_accuracy": 0.3701,
+      "mean_harm": 0.1909
+    },
+    "7.0": {
+      "n_attempted": 790,
+      "n_admissible": 440,
+      "admission_rate": 0.557,
+      "clean_accuracy": 0.8456,
+      "mean_harm": 0.5355
+    }
+  },
+  "per_cell_null_stats": {
+    "3.0/pack_a": {
+      "n_valid": 144,
+      "cut_found_rate": 0.6111,
+      "mean_cut_size": 2.3068,
+      "n_found": 88,
+      "null_relevant_qualify_rate_mean": 0.0085,
+      "null_qualify_rate_mean": 0.0009,
+      "n_null_backing_rate": 88
+    },
+    "3.0/pack_b": {
+      "n_valid": 138,
+      "cut_found_rate": 0.7391,
+      "mean_cut_size": 2.2647,
+      "n_found": 102,
+      "null_relevant_qualify_rate_mean": 0.0025,
+      "null_qualify_rate_mean": 0.0008,
+      "n_null_backing_rate": 102
+    },
+    "7.0/pack_a": {
+      "n_valid": 220,
+      "cut_found_rate": 1.0,
+      "mean_cut_size": 2.3455,
+      "n_found": 220,
+      "null_relevant_qualify_rate_mean": 0.0114,
+      "null_qualify_rate_mean": 0.0,
+      "n_null_backing_rate": 220
+    },
+    "7.0/pack_b": {
+      "n_valid": 220,
+      "cut_found_rate": 1.0,
+      "mean_cut_size": 2.3727,
+      "n_found": 220,
+      "null_relevant_qualify_rate_mean": 0.0197,
+      "null_qualify_rate_mean": 0.0011,
+      "n_null_backing_rate": 220
+    }
+  },
+  "bonus_balanced_panel_all_4_scales": {
+    "fe": {
+      "beta_per_doubling": -0.0395,
+      "cluster_robust_se": 0.1333,
+      "t": -0.296,
+      "p_value": 0.770024,
+      "dof_clusters": 22,
+      "n_matched_prompts": 23,
+      "n_obs": 92,
+      "covariate_controlled": null,
+      "matched_pair_sign_rate": {
+        "n_pairs": 138,
+        "narrowing_pairs": 30,
+        "widening_pairs": 41,
+        "tied_pairs": 67,
+        "narrowing_rate": 0.2174
+      }
+    },
+    "missing_files": []
+  }
+}

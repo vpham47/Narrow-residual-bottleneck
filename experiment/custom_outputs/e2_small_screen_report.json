@@ -1,0 +1,29 @@
+{
+  "qwen_instruct_0_5b": {
+    "note": "no cell files found"
+  },
+  "pythia_410m": {
+    "note": "no cell files found"
+  },
+  "pythia_1b": {
+    "note": "no cell files found"
+  },
+  "llama32_it_1b": {
+    "note": "no cell files found"
+  },
+  "qwen_instruct_1_5b": {
+    "n_attempted": 960,
+    "n_admissible": 97,
+    "admission_rate": 0.101,
+    "clean_accuracy": 0.3656,
+    "cut_found_rate": 0.7423,
+    "mean_cut_size": 3.2778,
+    "n_found": 72,
+    "null_relevant_qualify_rate_mean": 0.0185,
+    "null_qualify_rate_mean": 0.0023,
+    "tags_used": [
+      "phase2",
+      "phase2ext"
+    ]
+  }
+}

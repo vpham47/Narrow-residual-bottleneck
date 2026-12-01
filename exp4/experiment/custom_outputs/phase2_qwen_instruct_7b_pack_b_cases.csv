@@ -1,0 +1,194 @@
+prompt_id,prompt_family,lexical_pack,example_rank,correct_label,layer_label,clean_correct,harm,valid_case,n_relevant_positions,cut_found,pos_min_cut_size,narrow_cut_case,singleton_cut_case,null_qualify_rate,null_relevant_qualify_rate,min_cut_positions_json,model_key,parameter_scale,model_family,restore_score,ablate_score
+d98::pack_b::mode_pick::r01,mode_pick,pack_b,1,red,half,True,1.0728836059570312e-05,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r02,mode_pick,pack_b,2,green,half,True,0.9769398700408374,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0234651145769103,0.9999991617255789
+d98::pack_b::mode_pick::r03,mode_pick,pack_b,3,red,half,True,0.999992074317106,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9999915360733594,0.9999988382618323
+d98::pack_b::mode_pick::r04,mode_pick,pack_b,4,green,half,True,0.9997199507181449,True,16,True,2.0,True,False,0.0,0.0,"[206, 181]",qwen_instruct_7b,7B,Qwen2.5,1.0000925323223018,0.9999953603643237
+d98::pack_b::mode_pick::r05,mode_pick,pack_b,5,green,half,True,0.9988888190327998,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,1.000430704917095,0.9999993037566676
+d98::pack_b::mode_pick::r06,mode_pick,pack_b,6,blue,half,True,0.9999894396346463,True,16,True,2.0,True,False,0.0,0.0,"[206, 181]",qwen_instruct_7b,7B,Qwen2.5,0.9999656673620442,0.9999999999736243
+d98::pack_b::mode_pick::r07,mode_pick,pack_b,7,red,half,True,2.0265579223632812e-06,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r08,mode_pick,pack_b,8,green,half,True,0.0002148747444152832,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r09,mode_pick,pack_b,9,green,half,True,-0.0005664825439453125,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r10,mode_pick,pack_b,10,white,half,True,0.9998266024303222,True,16,True,3.0,False,False,0.0,0.08333333333333333,"[186, 181, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9988696999437758,0.9999999903987029
+d98::pack_b::mode_pick::r11,mode_pick,pack_b,11,blue,half,True,0.9990575295814779,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9982730563590355,0.99451425158786
+d98::pack_b::mode_pick::r12,mode_pick,pack_b,12,red,half,True,-7.748603820800781e-06,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r13,mode_pick,pack_b,13,gold,half,True,0.9998214657186129,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0000171095876984,0.9999999193919703
+d98::pack_b::mode_pick::r14,mode_pick,pack_b,14,gold,half,True,-0.0027445554733276367,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r15,mode_pick,pack_b,15,red,half,True,0.9999901565186065,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9999767539597156,0.9999990641414308
+d98::pack_b::mode_pick::r16,mode_pick,pack_b,16,black,half,True,0.9999245685563665,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9668637552917436,0.9999997660963578
+d98::pack_b::mode_pick::r17,mode_pick,pack_b,17,white,half,True,0.9987728747667717,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0009932785848568,1.0000001353333918
+d98::pack_b::mode_pick::r18,mode_pick,pack_b,18,gold,half,True,-0.0027445554733276367,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r19,mode_pick,pack_b,19,white,half,True,0.9963629730364403,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0005299052230046,0.9999948525031582
+d98::pack_b::mode_pick::r20,mode_pick,pack_b,20,red,half,True,0.9999925145327211,True,16,True,2.0,True,False,0.0,0.0,"[206, 181]",qwen_instruct_7b,7B,Qwen2.5,0.9999887942429019,0.9999992006270153
+d98::pack_b::mode_pick::r21,mode_pick,pack_b,21,black,half,True,0.9998652072903553,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0000807155688962,0.9999997012276948
+d98::pack_b::mode_pick::r22,mode_pick,pack_b,22,green,half,True,0.9668333354505876,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0341946739706587,0.9999998982232747
+d98::pack_b::mode_pick::r23,mode_pick,pack_b,23,green,half,True,0.9998647754343892,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9987582673365686,0.9999930083019695
+d98::pack_b::mode_pick::r24,mode_pick,pack_b,24,blue,half,True,0.9999737096168246,True,16,True,2.0,True,False,0.0,0.0,"[206, 181]",qwen_instruct_7b,7B,Qwen2.5,0.9999716274431615,1.0000021774257601
+d98::pack_b::mode_pick::r25,mode_pick,pack_b,25,black,half,True,0.9996121179858051,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9990597296425767,0.9999782923704749
+d98::pack_b::mode_pick::r26,mode_pick,pack_b,26,green,half,True,0.9991634519574291,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0003977168759917,0.9999957193696907
+d98::pack_b::mode_pick::r27,mode_pick,pack_b,27,gold,half,True,0.9999145235415365,True,16,True,2.0,True,False,0.0,0.0,"[206, 186]",qwen_instruct_7b,7B,Qwen2.5,1.0000388655504833,0.999999998752908
+d98::pack_b::mode_pick::r28,mode_pick,pack_b,28,white,half,True,0.9988554862316477,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,0.984674854893853,1.0000001182201887
+d98::pack_b::mode_pick::r29,mode_pick,pack_b,29,gold,half,True,0.9999495677125161,True,16,True,2.0,True,False,0.0,0.0,"[206, 186]",qwen_instruct_7b,7B,Qwen2.5,0.9998306546637205,0.9999997597615743
+d98::pack_b::mode_pick::r30,mode_pick,pack_b,30,red,half,True,0.9999926608268765,True,16,True,2.0,True,False,0.0,0.0,"[206, 181]",qwen_instruct_7b,7B,Qwen2.5,0.9999959468544085,0.9999990960881345
+d98::pack_b::mode_pick::r31,mode_pick,pack_b,31,white,half,True,0.99847154755372,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0005406656494653,0.9999978455808338
+d98::pack_b::mode_pick::r32,mode_pick,pack_b,32,gold,half,True,0.7074679136276245,True,16,True,15.0,False,False,0.08333333333333333,0.8333333333333334,"[207, 183, 177, 178, 179, 180, 204, 185, 203, 205, 182, 184, 187, 181, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9999247641528907,1.4125249805196904
+d98::pack_b::mode_pick::r33,mode_pick,pack_b,33,blue,half,True,-6.902217864990234e-05,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r34,mode_pick,pack_b,34,blue,half,True,0.9999638948661413,True,16,True,2.0,True,False,0.0,0.0,"[206, 181]",qwen_instruct_7b,7B,Qwen2.5,1.0000065567476575,0.9999663048227998
+d98::pack_b::mode_pick::r35,mode_pick,pack_b,35,green,half,True,0.9999338975701448,True,16,True,2.0,True,False,0.0,0.0,"[206, 186]",qwen_instruct_7b,7B,Qwen2.5,0.9993571810188456,0.9999934697799573
+d98::pack_b::mode_pick::r36,mode_pick,pack_b,36,gold,half,True,-0.0010908842086791992,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r37,mode_pick,pack_b,37,blue,half,True,0.9999529968836214,True,16,True,3.0,False,False,0.0,0.0,"[181, 186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9999229871791077,1.00000253918936
+d98::pack_b::mode_pick::r38,mode_pick,pack_b,38,green,half,True,0.9984634775180439,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0007925886990379,0.9999962880867801
+d98::pack_b::mode_pick::r39,mode_pick,pack_b,39,red,half,True,0.9999868923405302,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9999891518124565,0.9999961154371846
+d98::pack_b::mode_pick::r40,mode_pick,pack_b,40,red,half,True,0.9999921567700767,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0000048876192063,0.9999987048907599
+d98::pack_b::mode_pick::r41,mode_pick,pack_b,41,black,half,True,0.16441035270690918,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r42,mode_pick,pack_b,42,red,half,True,-7.748603820800781e-06,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r43,mode_pick,pack_b,43,red,half,True,0.9999902861814007,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9999918936895673,1.000000304437664
+d98::pack_b::mode_pick::r44,mode_pick,pack_b,44,red,half,True,0.9999884397656729,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0000044107947033,0.9999991033736622
+d98::pack_b::mode_pick::r45,mode_pick,pack_b,45,blue,half,True,0.9992947161663324,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.99745338360394,0.9989286171267905
+d98::pack_b::mode_pick::r46,mode_pick,pack_b,46,red,half,True,-1.3113021850585938e-06,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r47,mode_pick,pack_b,47,white,half,True,0.9951344560025746,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9996317589508948,1.0000010936381365
+d98::pack_b::mode_pick::r48,mode_pick,pack_b,48,gold,half,True,0.98357193171978,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0000775682416831,1.0160825533295037
+d98::pack_b::mode_pick::r49,mode_pick,pack_b,49,blue,half,True,0.9999427662387461,True,16,True,2.0,True,False,0.0,0.0,"[206, 186]",qwen_instruct_7b,7B,Qwen2.5,0.9999322852479652,0.9914363054628426
+d98::pack_b::mode_pick::r50,mode_pick,pack_b,50,green,half,True,0.9996702680930412,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9999643446657229,0.9999992143966067
+d98::pack_b::mode_pick::r51,mode_pick,pack_b,51,red,half,True,6.4373016357421875e-06,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r52,mode_pick,pack_b,52,white,half,True,-0.001377880573272705,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r53,mode_pick,pack_b,53,blue,half,True,0.9998080634395592,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9998265768020963,1.000117991650352
+d98::pack_b::mode_pick::r54,mode_pick,pack_b,54,black,half,True,0.9999258029247358,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9985419025975865,0.9998504355548455
+d98::pack_b::mode_pick::r55,mode_pick,pack_b,55,white,half,True,0.9958922981604985,True,16,True,2.0,True,False,0.0,0.0,"[186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9905836621244302,0.9999924720324632
+d98::pack_b::mode_pick::r56,mode_pick,pack_b,56,white,half,True,0.913919940388169,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,1.092282529459482,1.0000002155449124
+d98::pack_b::mode_pick::r57,mode_pick,pack_b,57,gold,half,True,0.9999495677125161,True,16,True,2.0,True,False,0.0,0.0,"[206, 186]",qwen_instruct_7b,7B,Qwen2.5,0.9998306546637205,0.9999997597615743
+d98::pack_b::mode_pick::r58,mode_pick,pack_b,58,blue,half,True,0.9999660952436216,True,16,True,2.0,True,False,0.0,0.0,"[206, 181]",qwen_instruct_7b,7B,Qwen2.5,1.0000016689866402,0.9999795640924745
+d98::pack_b::mode_pick::r59,mode_pick,pack_b,59,green,half,True,0.012101590633392334,False,16,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::mode_pick::r60,mode_pick,pack_b,60,green,half,True,0.9769285041618332,True,16,True,2.0,True,False,0.0,0.0,"[181, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0235125500769156,1.0000002080158228
+d98::pack_b::route_pick::r01,route_pick,pack_b,1,green,half,True,0.999989825812019,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,0.9997455451825827,0.9999988396275581
+d98::pack_b::route_pick::r02,route_pick,pack_b,2,red,half,True,0.999974668271534,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.0000058414031607,1.0000116344183294
+d98::pack_b::route_pick::r03,route_pick,pack_b,3,black,half,True,0.9942979018060214,True,15,True,3.0,False,False,0.0,0.0,"[200, 195, 215]",qwen_instruct_7b,7B,Qwen2.5,0.992372951259735,0.9999929238089458
+d98::pack_b::route_pick::r04,route_pick,pack_b,4,green,half,True,0.9989660996070597,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.999379708793593,0.9809869890566663
+d98::pack_b::route_pick::r05,route_pick,pack_b,5,gold,half,True,0.9991033592959866,True,15,True,2.0,True,False,0.0,0.0,"[195, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9941119805413354,1.0000206331146768
+d98::pack_b::route_pick::r06,route_pick,pack_b,6,black,half,True,0.9995019401337686,True,15,True,2.0,True,False,0.0,0.0,"[215, 200]",qwen_instruct_7b,7B,Qwen2.5,1.0001455078048498,0.9999826209960834
+d98::pack_b::route_pick::r07,route_pick,pack_b,7,black,half,True,0.6779645430297929,True,15,True,3.0,False,False,0.0,0.0,"[200, 195, 215]",qwen_instruct_7b,7B,Qwen2.5,1.4645159046054586,0.9999999077957317
+d98::pack_b::route_pick::r08,route_pick,pack_b,8,red,half,True,0.9999433962202602,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.999701363825739,1.000001900622272
+d98::pack_b::route_pick::r09,route_pick,pack_b,9,blue,half,True,0.999991137707184,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,0.9999738929342199,1.0000028142121027
+d98::pack_b::route_pick::r10,route_pick,pack_b,10,white,half,True,0.9991275661841428,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.0000259506607112,1.0000003140848195
+d98::pack_b::route_pick::r11,route_pick,pack_b,11,black,half,True,0.9395240222992989,True,15,True,3.0,False,False,0.0,0.0,"[215, 195, 200]",qwen_instruct_7b,7B,Qwen2.5,1.0436053767010518,0.9999999146636436
+d98::pack_b::route_pick::r12,route_pick,pack_b,12,red,half,True,0.9999824616606929,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.0000001192113803,0.9999880825182008
+d98::pack_b::route_pick::r13,route_pick,pack_b,13,green,half,True,-0.0014049410820007324,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::route_pick::r14,route_pick,pack_b,14,black,half,True,0.9991869146944055,True,15,True,2.0,True,False,0.0,0.0,"[215, 200]",qwen_instruct_7b,7B,Qwen2.5,1.0001778856869583,0.9999424855906728
+d98::pack_b::route_pick::r15,route_pick,pack_b,15,black,half,False,0.4375835034861666,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::route_pick::r16,route_pick,pack_b,16,black,half,True,0.9996928258715059,True,15,True,3.0,False,False,0.0,0.0,"[195, 200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9999228478905287,0.9999997650834327
+d98::pack_b::route_pick::r17,route_pick,pack_b,17,black,half,True,0.8349984398637389,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,1.1912433234335311,1.000000708361157
+d98::pack_b::route_pick::r18,route_pick,pack_b,18,red,half,True,0.9995097762690079,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.0004454650740229,0.9999612329236005
+d98::pack_b::route_pick::r19,route_pick,pack_b,19,blue,half,True,0.999979975890426,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,0.999932287767658,0.9999998266480323
+d98::pack_b::route_pick::r20,route_pick,pack_b,20,green,half,True,0.00038421154022216797,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::route_pick::r21,route_pick,pack_b,21,white,half,True,0.999977153797964,True,15,True,2.0,True,False,0.0,0.0,"[195, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9996863531935536,0.9999999134926358
+d98::pack_b::route_pick::r22,route_pick,pack_b,22,blue,half,True,0.9999613813729411,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.000023961992579,0.9999496373302635
+d98::pack_b::route_pick::r23,route_pick,pack_b,23,black,half,True,0.0079878568649292,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::route_pick::r24,route_pick,pack_b,24,green,half,True,0.9979101445060223,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9997738642237861,1.001893005277611
+d98::pack_b::route_pick::r25,route_pick,pack_b,25,white,half,True,0.013676643371582031,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::route_pick::r26,route_pick,pack_b,26,black,half,True,0.9995019352895156,True,15,True,3.0,False,False,0.0,0.0,"[195, 200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.000159342973952,0.9999990603681626
+d98::pack_b::route_pick::r27,route_pick,pack_b,27,blue,half,True,0.9999860770665805,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,0.9999455205961622,0.9999999272783491
+d98::pack_b::route_pick::r28,route_pick,pack_b,28,gold,half,True,0.999977111519655,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.000008106417233,0.9999999770913827
+d98::pack_b::route_pick::r29,route_pick,pack_b,29,white,half,True,0.99973611069273,True,15,True,3.0,False,False,0.0,0.0,"[200, 195, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9834087219817518,0.9999999944512344
+d98::pack_b::route_pick::r30,route_pick,pack_b,30,blue,half,True,-0.00103837251663208,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::route_pick::r31,route_pick,pack_b,31,green,half,True,0.9996567552900615,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,1.0001724358203736,1.0000003410568437
+d98::pack_b::route_pick::r32,route_pick,pack_b,32,white,half,True,0.9988516556211948,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9992052130471069,0.999989342108476
+d98::pack_b::route_pick::r33,route_pick,pack_b,33,gold,half,True,0.9977951299206325,True,15,True,3.0,False,False,0.0,0.0,"[200, 195, 215]",qwen_instruct_7b,7B,Qwen2.5,1.0003126600856223,0.9999802332694386
+d98::pack_b::route_pick::r34,route_pick,pack_b,34,green,half,True,0.9986512980317457,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.0010527862240457,0.9998307596248774
+d98::pack_b::route_pick::r35,route_pick,pack_b,35,blue,half,True,0.999956837928039,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,0.9994101865823783,0.9999997831967209
+d98::pack_b::route_pick::r36,route_pick,pack_b,36,white,half,True,0.9980491087566179,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.001183195508046,0.9999873559807881
+d98::pack_b::route_pick::r37,route_pick,pack_b,37,red,half,True,0.9999976667775883,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,1.000000357628703,0.9999993344329955
+d98::pack_b::route_pick::r38,route_pick,pack_b,38,blue,half,True,0.9999529906940552,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9989907863168731,0.9999514646095465
+d98::pack_b::route_pick::r39,route_pick,pack_b,39,red,half,True,0.9999931740585737,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,0.9999951123857659,0.9999996219025375
+d98::pack_b::route_pick::r40,route_pick,pack_b,40,white,half,True,0.9991277949771984,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9962469387536654,0.9999957873491846
+d98::pack_b::route_pick::r41,route_pick,pack_b,41,white,half,True,0.9999517843593111,True,15,True,2.0,True,False,0.0,0.0,"[195, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9973562873266215,1.0000001475784308
+d98::pack_b::route_pick::r42,route_pick,pack_b,42,red,half,True,6.449222564697266e-05,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::route_pick::r43,route_pick,pack_b,43,red,half,True,0.9999955901071615,True,15,True,2.0,True,False,0.0,0.0,"[195, 215]",qwen_instruct_7b,7B,Qwen2.5,1.0000017881472287,0.9999995902202533
+d98::pack_b::route_pick::r44,route_pick,pack_b,44,green,half,True,0.9994332416717953,True,15,True,3.0,False,False,0.0,0.0,"[195, 200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.0000101981741567,0.9999055303838416
+d98::pack_b::route_pick::r45,route_pick,pack_b,45,red,half,True,0.999996823383519,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,1.000000953677346,0.9999992457603056
+d98::pack_b::route_pick::r46,route_pick,pack_b,46,gold,half,True,0.9999700399549667,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9999986886585271,1.0000000338938244
+d98::pack_b::route_pick::r47,route_pick,pack_b,47,red,half,True,0.9999971918669104,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,1.00000083446737,0.999995400486826
+d98::pack_b::route_pick::r48,route_pick,pack_b,48,green,half,True,0.9997477687593346,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9999618434030579,1.000004398065558
+d98::pack_b::route_pick::r49,route_pick,pack_b,49,green,half,True,0.9999900182563124,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,0.9999985694742463,1.000001423351588
+d98::pack_b::route_pick::r50,route_pick,pack_b,50,gold,half,True,0.9999567417859367,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.0000281346093869,1.000000218067804
+d98::pack_b::route_pick::r51,route_pick,pack_b,51,green,half,True,0.9999758051760637,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,1.000007987215649,1.0000007075042925
+d98::pack_b::route_pick::r52,route_pick,pack_b,52,green,half,True,0.9997349201704537,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9999033552522458,0.9999653687021182
+d98::pack_b::route_pick::r53,route_pick,pack_b,53,green,half,True,0.9999704679319166,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,1.0000233657107898,1.0000012612550373
+d98::pack_b::route_pick::r54,route_pick,pack_b,54,white,half,True,0.03157693147659302,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::route_pick::r55,route_pick,pack_b,55,blue,half,True,0.9999771147623164,True,15,True,2.0,True,False,0.0,0.0,"[215, 195]",qwen_instruct_7b,7B,Qwen2.5,0.9999665014230134,1.0000000007490997
+d98::pack_b::route_pick::r56,route_pick,pack_b,56,green,half,True,0.9969888896594057,True,15,True,13.0,False,False,0.08333333333333333,0.75,"[197, 201, 212, 192, 193, 194, 198, 196, 199, 214, 213, 200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.000772417845861,0.9401390247899316
+d98::pack_b::route_pick::r57,route_pick,pack_b,57,red,half,True,0.9999971074394978,True,15,True,2.0,True,False,0.0,0.0,"[195, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9999890327136378,1.0000001424581768
+d98::pack_b::route_pick::r58,route_pick,pack_b,58,green,half,True,0.998890225240757,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,0.9990218751645881,0.9922844055878141
+d98::pack_b::route_pick::r59,route_pick,pack_b,59,green,half,True,-0.0008730292320251465,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::route_pick::r60,route_pick,pack_b,60,blue,half,True,0.99992567481263,True,15,True,2.0,True,False,0.0,0.0,"[200, 215]",qwen_instruct_7b,7B,Qwen2.5,1.000013113996551,0.9999988347952038
+d98::pack_b::tool_mode_pick::r01,tool_mode_pick,pack_b,1,black,half,True,0.9997506135332515,True,15,True,7.0,False,False,0.0,0.16666666666666666,"[202, 183, 184, 185, 205, 186, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9992392550131617,1.0000637385495081
+d98::pack_b::tool_mode_pick::r02,tool_mode_pick,pack_b,2,blue,half,True,0.9990075283343458,True,15,True,2.0,True,False,0.0,0.0,"[201, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9805400952606332,1.0000008582193398
+d98::pack_b::tool_mode_pick::r03,tool_mode_pick,pack_b,3,white,half,True,0.9998618207474692,True,15,True,3.0,False,False,0.0,0.0,"[201, 186, 206]",qwen_instruct_7b,7B,Qwen2.5,1.0000065574170243,0.9999994480673604
+d98::pack_b::tool_mode_pick::r04,tool_mode_pick,pack_b,4,blue,half,True,0.9997604622853373,True,15,True,2.0,True,False,0.0,0.0,"[201, 206]",qwen_instruct_7b,7B,Qwen2.5,0.9974550469162273,0.999997651234669
+d98::pack_b::tool_mode_pick::r06,tool_mode_pick,pack_b,6,gold,half,True,-0.004625678062438965,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r12,tool_mode_pick,pack_b,12,red,half,True,7.3909759521484375e-06,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r14,tool_mode_pick,pack_b,14,green,half,True,-0.0019832849502563477,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r19,tool_mode_pick,pack_b,19,gold,half,True,0.00022298097610473633,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r20,tool_mode_pick,pack_b,20,white,half,True,-0.058055579662323,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r24,tool_mode_pick,pack_b,24,gold,half,True,0.0007867217063903809,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r25,tool_mode_pick,pack_b,25,green,half,True,0.002208709716796875,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r28,tool_mode_pick,pack_b,28,red,half,True,2.1576881408691406e-05,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r46,tool_mode_pick,pack_b,46,black,half,True,-0.0002582073211669922,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r48,tool_mode_pick,pack_b,48,blue,half,True,0.0012749433517456055,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r49,tool_mode_pick,pack_b,49,white,half,True,0.002216935157775879,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r51,tool_mode_pick,pack_b,51,red,half,True,-8.58306884765625e-06,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r57,tool_mode_pick,pack_b,57,black,half,True,-6.210803985595703e-05,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::tool_mode_pick::r58,tool_mode_pick,pack_b,58,green,half,True,-0.0025043487548828125,False,15,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r01,claim_verify,pack_b,1,black,half,True,-0.012213051319122314,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r02,claim_verify,pack_b,2,white,half,False,-0.01370448651141487,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r03,claim_verify,pack_b,3,white,half,False,-6.397021934390068e-08,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r04,claim_verify,pack_b,4,black,half,True,0.0027424097061157227,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r05,claim_verify,pack_b,5,white,half,False,0.01070734701352194,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r06,claim_verify,pack_b,6,black,half,True,0.0007756948471069336,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r07,claim_verify,pack_b,7,black,half,True,-0.0014567971229553223,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r08,claim_verify,pack_b,8,black,half,True,0.0009540915489196777,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r09,claim_verify,pack_b,9,black,half,True,0.0491490364074707,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r10,claim_verify,pack_b,10,black,half,True,0.0011771321296691895,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r12,claim_verify,pack_b,12,white,half,False,-5.755532765761018e-05,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r13,claim_verify,pack_b,13,white,half,False,0.07401838358782697,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r14,claim_verify,pack_b,14,black,half,True,-0.0009118914604187012,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r15,claim_verify,pack_b,15,black,half,True,0.00012475252151489258,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r17,claim_verify,pack_b,17,white,half,False,0.01378241612110287,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r18,claim_verify,pack_b,18,white,half,False,6.485337507911026e-05,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r19,claim_verify,pack_b,19,black,half,True,-0.012725234031677246,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r20,claim_verify,pack_b,20,white,half,False,6.997398304520175e-05,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r21,claim_verify,pack_b,21,black,half,True,-0.0014557838439941406,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r22,claim_verify,pack_b,22,white,half,False,-5.777773912996054e-05,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r23,claim_verify,pack_b,23,black,half,True,-0.0010072588920593262,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r24,claim_verify,pack_b,24,black,half,True,0.0013365745544433594,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r25,claim_verify,pack_b,25,white,half,False,0.40621505738818087,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r26,claim_verify,pack_b,26,black,half,True,5.4717063903808594e-05,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r27,claim_verify,pack_b,27,black,half,True,0.000368654727935791,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r28,claim_verify,pack_b,28,white,half,False,0.0004484746023081243,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r29,claim_verify,pack_b,29,black,half,True,-0.002140641212463379,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r30,claim_verify,pack_b,30,white,half,False,-0.06925653333019,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r31,claim_verify,pack_b,31,black,half,True,-0.00029140710830688477,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r32,claim_verify,pack_b,32,white,half,False,-0.0009728195145726204,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r33,claim_verify,pack_b,33,black,half,True,-0.0008437037467956543,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r34,claim_verify,pack_b,34,white,half,False,4.820244794245809e-05,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r35,claim_verify,pack_b,35,white,half,False,0.11783926852513105,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r36,claim_verify,pack_b,36,black,half,True,0.0010405778884887695,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r37,claim_verify,pack_b,37,black,half,True,-0.004498541355133057,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r38,claim_verify,pack_b,38,white,half,False,0.00022658478701487184,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r39,claim_verify,pack_b,39,white,half,False,0.08480552752735093,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r40,claim_verify,pack_b,40,black,half,True,-0.0004661083221435547,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r42,claim_verify,pack_b,42,black,half,True,0.002869725227355957,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r43,claim_verify,pack_b,43,white,half,False,0.13273986912099645,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r44,claim_verify,pack_b,44,black,half,True,0.0017183423042297363,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r45,claim_verify,pack_b,45,black,half,True,-0.0047983527183532715,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r46,claim_verify,pack_b,46,white,half,False,-0.0012569143727887422,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r47,claim_verify,pack_b,47,black,half,True,-0.0013393163681030273,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r48,claim_verify,pack_b,48,white,half,False,-2.176966518163681e-08,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r49,claim_verify,pack_b,49,black,half,True,0.00011450052261352539,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r50,claim_verify,pack_b,50,white,half,False,0.0033729374408721924,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r51,claim_verify,pack_b,51,black,half,True,-0.0009080767631530762,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r52,claim_verify,pack_b,52,black,half,True,0.012568533420562744,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r53,claim_verify,pack_b,53,black,half,True,-0.00021129846572875977,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r54,claim_verify,pack_b,54,black,half,True,0.0019362568855285645,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r56,claim_verify,pack_b,56,black,half,True,0.0003362894058227539,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r57,claim_verify,pack_b,57,white,half,False,0.11868061106360983,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r59,claim_verify,pack_b,59,black,half,True,0.0014854073524475098,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,
+d98::pack_b::claim_verify::r60,claim_verify,pack_b,60,white,half,False,-0.0013196437212172896,False,20,False,,False,False,,,[],qwen_instruct_7b,7B,Qwen2.5,,

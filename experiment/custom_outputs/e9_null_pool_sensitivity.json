@@ -1,0 +1,368 @@
+{
+  "synthetic_pool_table": [
+    {
+      "cell": "Qwen2.5-1.5B/a",
+      "family": "Qwen2.5",
+      "scale": 1.5,
+      "n_found": 22,
+      "mean_pool_size": 15.8,
+      "null_relevant_only": 0.0417,
+      "null_all_evidence": 0.0076
+    },
+    {
+      "cell": "Qwen2.5-1.5B/b",
+      "family": "Qwen2.5",
+      "scale": 1.5,
+      "n_found": 18,
+      "mean_pool_size": 15.7,
+      "null_relevant_only": 0.0046,
+      "null_all_evidence": 0.0
+    },
+    {
+      "cell": "Qwen2.5-3B/a",
+      "family": "Qwen2.5",
+      "scale": 3.0,
+      "n_found": 47,
+      "mean_pool_size": 15.3,
+      "null_relevant_only": 0.0106,
+      "null_all_evidence": 0.0
+    },
+    {
+      "cell": "Qwen2.5-3B/b",
+      "family": "Qwen2.5",
+      "scale": 3.0,
+      "n_found": 41,
+      "mean_pool_size": 15.6,
+      "null_relevant_only": 0.0041,
+      "null_all_evidence": 0.002
+    },
+    {
+      "cell": "Qwen2.5-7B/a",
+      "family": "Qwen2.5",
+      "scale": 7.0,
+      "n_found": 100,
+      "mean_pool_size": 15.4,
+      "null_relevant_only": 0.0175,
+      "null_all_evidence": 0.0
+    },
+    {
+      "cell": "Qwen2.5-7B/b",
+      "family": "Qwen2.5",
+      "scale": 7.0,
+      "n_found": 100,
+      "mean_pool_size": 15.4,
+      "null_relevant_only": 0.0183,
+      "null_all_evidence": 0.0017
+    },
+    {
+      "cell": "Qwen2.5-14B/a",
+      "family": "Qwen2.5",
+      "scale": 14.0,
+      "n_found": 60,
+      "mean_pool_size": 15.7,
+      "null_relevant_only": 0.0,
+      "null_all_evidence": 0.0
+    },
+    {
+      "cell": "Qwen2.5-14B/b",
+      "family": "Qwen2.5",
+      "scale": 14.0,
+      "n_found": 60,
+      "mean_pool_size": 15.8,
+      "null_relevant_only": 0.025,
+      "null_all_evidence": 0.005
+    },
+    {
+      "cell": "Gemma2-9B/a",
+      "family": "Gemma2",
+      "scale": 9.0,
+      "n_found": 56,
+      "mean_pool_size": 18.0,
+      "null_relevant_only": 0.0,
+      "null_all_evidence": 0.0
+    },
+    {
+      "cell": "Qwen3-8B/a",
+      "family": "Qwen3",
+      "scale": 8.0,
+      "n_found": 24,
+      "mean_pool_size": 16.0,
+      "null_relevant_only": 0.0,
+      "null_all_evidence": 0.0
+    },
+    {
+      "cell": "Mistral-7B/a",
+      "family": "Mistral",
+      "scale": 7.0,
+      "n_found": 11,
+      "mean_pool_size": 19.0,
+      "null_relevant_only": 0.0,
+      "null_all_evidence": 0.0
+    },
+    {
+      "cell": "Llama3.2-3B/a",
+      "family": "Llama3.2",
+      "scale": 3.0,
+      "n_found": 1,
+      "mean_pool_size": 15.0,
+      "null_relevant_only": 0.0,
+      "null_all_evidence": 0.0
+    },
+    {
+      "cell": "Gemma3-4B/a",
+      "family": "Gemma3",
+      "scale": 4.0,
+      "n_found": 3,
+      "mean_pool_size": 18.0,
+      "null_relevant_only": 0.0,
+      "null_all_evidence": 0.0
+    }
+  ],
+  "realdata_pool_table": [
+    {
+      "task": "SQuAD (single-hop)",
+      "model_key": "gemma2_it_9b",
+      "shard": "shard0",
+      "n_valid": 80,
+      "cut_found_rate": 0.5875,
+      "mean_pool_size": 12.6125,
+      "null_enlarged": 0.0460992908,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "SQuAD (single-hop)",
+      "model_key": "gemma2_it_9b",
+      "shard": "shard1",
+      "n_valid": 80,
+      "cut_found_rate": 0.5625,
+      "mean_pool_size": 13.475,
+      "null_enlarged": 0.0759259259,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "SQuAD (single-hop)",
+      "model_key": "qwen_instruct_14b",
+      "shard": "shard0",
+      "n_valid": 80,
+      "cut_found_rate": 0.8,
+      "mean_pool_size": 13.0875,
+      "null_enlarged": 0.0885416667,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "SQuAD (single-hop)",
+      "model_key": "qwen_instruct_14b",
+      "shard": "shard1",
+      "n_valid": 80,
+      "cut_found_rate": 0.775,
+      "mean_pool_size": 13.0625,
+      "null_enlarged": 0.0913978495,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "SQuAD (single-hop)",
+      "model_key": "qwen_instruct_7b",
+      "shard": "shard0",
+      "n_valid": 80,
+      "cut_found_rate": 0.9125,
+      "mean_pool_size": 13.4625,
+      "null_enlarged": 0.0776255708,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "SQuAD (single-hop)",
+      "model_key": "qwen_instruct_7b",
+      "shard": "shard1",
+      "n_valid": 80,
+      "cut_found_rate": 0.8375,
+      "mean_pool_size": 13.2625,
+      "null_enlarged": 0.1007462687,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "HotpotQA (multi-hop)",
+      "model_key": "gemma2_it_9b",
+      "shard": "shard0",
+      "n_valid": 60,
+      "cut_found_rate": 0.6,
+      "mean_pool_size": 18.5833333333,
+      "null_enlarged": 0.0462962963,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "HotpotQA (multi-hop)",
+      "model_key": "gemma2_it_9b",
+      "shard": "shard1",
+      "n_valid": 60,
+      "cut_found_rate": 0.5,
+      "mean_pool_size": 18.8,
+      "null_enlarged": 0.0277777778,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "HotpotQA (multi-hop)",
+      "model_key": "mistral_nemo_it",
+      "shard": "shard0",
+      "n_valid": 50,
+      "cut_found_rate": 0.22,
+      "mean_pool_size": 18.24,
+      "null_enlarged": 0.053030303,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "HotpotQA (multi-hop)",
+      "model_key": "mistral_nemo_it",
+      "shard": "shard1",
+      "n_valid": 50,
+      "cut_found_rate": 0.18,
+      "mean_pool_size": 18.44,
+      "null_enlarged": 0.0277777778,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "HotpotQA (multi-hop)",
+      "model_key": "olmo2_it_13b",
+      "shard": "shard0",
+      "n_valid": 50,
+      "cut_found_rate": 0.56,
+      "mean_pool_size": 18.44,
+      "null_enlarged": 0.0327380952,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "HotpotQA (multi-hop)",
+      "model_key": "olmo2_it_13b",
+      "shard": "shard1",
+      "n_valid": 50,
+      "cut_found_rate": 0.4,
+      "mean_pool_size": 18.28,
+      "null_enlarged": 0.025,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "HotpotQA (multi-hop)",
+      "model_key": "qwen3_8b",
+      "shard": "shard0",
+      "n_valid": 56,
+      "cut_found_rate": 0.5357142857,
+      "mean_pool_size": 17.8214285714,
+      "null_enlarged": 0.05,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "HotpotQA (multi-hop)",
+      "model_key": "qwen3_8b",
+      "shard": "shard1",
+      "n_valid": 56,
+      "cut_found_rate": 0.5,
+      "mean_pool_size": 18.6964285714,
+      "null_enlarged": 0.0327380952,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "HotpotQA (multi-hop)",
+      "model_key": "qwen_instruct_7b",
+      "shard": "shard0",
+      "n_valid": 60,
+      "cut_found_rate": 0.6833333333,
+      "mean_pool_size": 18.4333333333,
+      "null_enlarged": 0.0589430894,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "HotpotQA (multi-hop)",
+      "model_key": "qwen_instruct_7b",
+      "shard": "shard1",
+      "n_valid": 60,
+      "cut_found_rate": 0.75,
+      "mean_pool_size": 18.85,
+      "null_enlarged": 0.0314814815,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "GSM8K (math)",
+      "model_key": "gemma2_it_9b",
+      "shard": "shard0",
+      "n_valid": 30,
+      "cut_found_rate": 0.5333333333,
+      "mean_pool_size": 9.3666666667,
+      "null_enlarged": 0.1302083333,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "GSM8K (math)",
+      "model_key": "gemma2_it_9b",
+      "shard": "shard1",
+      "n_valid": 30,
+      "cut_found_rate": 0.4,
+      "mean_pool_size": 10.0,
+      "null_enlarged": 0.0833333333,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "GSM8K (math)",
+      "model_key": "qwen3_8b",
+      "shard": "shard0",
+      "n_valid": 60,
+      "cut_found_rate": 0.5333333333,
+      "mean_pool_size": 9.2666666667,
+      "null_enlarged": 0.0963541667,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "GSM8K (math)",
+      "model_key": "qwen3_8b",
+      "shard": "shard1",
+      "n_valid": 60,
+      "cut_found_rate": 0.35,
+      "mean_pool_size": 10.6333333333,
+      "null_enlarged": 0.0833333333,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "GSM8K (math)",
+      "model_key": "qwen_instruct_7b",
+      "shard": "shard0",
+      "n_valid": 60,
+      "cut_found_rate": 0.6,
+      "mean_pool_size": 9.9833333333,
+      "null_enlarged": 0.1064814815,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "GSM8K (math)",
+      "model_key": "qwen_instruct_7b",
+      "shard": "shard1",
+      "n_valid": 60,
+      "cut_found_rate": 0.4333333333,
+      "mean_pool_size": 11.05,
+      "null_enlarged": 0.0769230769,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "NQ-long (long-context, large pool)",
+      "model_key": "gemma2_it_9b",
+      "shard": "shard0",
+      "n_valid": 40,
+      "cut_found_rate": 0.75,
+      "mean_pool_size": 98.825,
+      "null_enlarged": 0.0055555556,
+      "null_control_only": 0.0
+    },
+    {
+      "task": "NQ-long (long-context, large pool)",
+      "model_key": "qwen_instruct_7b",
+      "shard": "shard0",
+      "n_valid": 40,
+      "cut_found_rate": 0.875,
+      "mean_pool_size": 98.8,
+      "null_enlarged": 0.0047619048,
+      "null_control_only": 0.0
+    }
+  ],
+  "verdicts": [
+    "Synthetic benchmark: null_relevant_only ranges 0.0000-0.0417, null_all_evidence ranges 0.0000-0.0076 across 13 cells/families. Pool composition (relevant-only vs all-evidence) shifts the null's absolute level (mean |gap|=0.0081), but both stay far below cut-found rates everywhere -- never close to threatening the cut-beats-null claim.",
+    "Real data, pool SIZE sensitivity: smallest pool (GSM8K (math), ~9 positions) gives null_enlarged=0.0964; largest pool (NQ-long (long-context, large pool), ~99 positions, 10.7x larger) gives null_enlarged=0.0056. Enlarging the pool ~11x does NOT inflate the null back up toward the cut -- if anything it drops further, since a bigger random pool makes it harder to accidentally replicate the cut by chance.",
+    "Real data, control-only pool (never overlapping the actual evidence span): null_control_only = 0.0000 pooled across 24 cells (max 0.0000) -- the strictest null tested anywhere in this repo stays essentially at zero, regardless of task or pool size."
+  ]
+}

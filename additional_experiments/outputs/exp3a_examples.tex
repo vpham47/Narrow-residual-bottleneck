@@ -1,0 +1,256 @@
+% requires \usepackage{xcolor}; \definecolor{cutblue}{RGB}{198,219,239}
+
+\paragraph{identified, narrow (= ground truth)} (phase2:qwen\_instruct\_7b:pack\_a, cut size 2)
+{\small\ttfamily
+Observation code: \underline{blue}.\\
+Registry code: \colorbox{cutblue}{gold}.\\
+Alpha track: red.\\
+Beta track: white.\\
+Tool code: black.\\
+Mode selector: \colorbox{cutblue}{registry}.\\
+Route selector: beta.\\
+Claim code: red.\\
+Archive code: white.\\
+Decoy code: green.\\
+Question: if Mode selector is observation, copy the Observation code label exactly; otherwise copy the Registry code label exactly.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase2:qwen\_instruct\_7b:pack\_a, cut size 2)
+{\small\ttfamily
+Observation code: white.\\
+Registry code: blue.\\
+Alpha track: \colorbox{cutblue}{black}.\\
+Beta track: \underline{green}.\\
+Tool code: gold.\\
+Mode selector: observation.\\
+Route selector: \colorbox{cutblue}{alpha}.\\
+Claim code: black.\\
+Archive code: blue.\\
+Decoy code: white.\\
+Question: if Route selector is alpha, copy the Alpha track label exactly; otherwise copy the Beta track label exactly.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase2:qwen\_instruct\_7b:pack\_a, cut size 2)
+{\small\ttfamily
+Observation code: black.\\
+Registry code: \colorbox{cutblue}{red}.\\
+Alpha track: blue.\\
+Beta track: green.\\
+Tool code: \underline{gold}.\\
+Mode selector: \colorbox{cutblue}{registry}.\\
+Route selector: beta.\\
+Claim code: white.\\
+Archive code: red.\\
+Decoy code: black.\\
+Question: if Mode selector is tool, copy the Tool code label exactly; otherwise copy the Registry code label exactly.\\
+}
+
+\paragraph{identified, wide} (phase2:qwen\_instruct\_7b:pack\_a, cut size 14)
+{\small\ttfamily
+\colorbox{cutblue}{Observ}\colorbox{cutblue}{ation} \colorbox{cutblue}{code}\colorbox{cutblue}{:} \colorbox{cutblue}{green}.\\
+\colorbox{cutblue}{Registry} \colorbox{cutblue}{code}\colorbox{cutblue}{:} \colorbox{cutblue}{blue}\colorbox{cutblue}{.}\\
+Alpha track: black.\\
+Beta track: red.\\
+Tool code: gold.\\
+\colorbox{cutblue}{Mode} \colorbox{cutblue}{selector}\colorbox{cutblue}{:} \colorbox{cutblue}{registry}.\\
+Route selector: beta.\\
+Claim code: red.\\
+Archive code: gold.\\
+Decoy code: white.\\
+Question: if Mode selector is observation, copy the Observation code label exactly; otherwise copy the Registry code label exactly.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase2:qwen\_instruct\_7b:pack\_b, cut size 2)
+{\small\ttfamily
+Observation mark = \colorbox{cutblue}{green}.\\
+Registry mark = \underline{red}.\\
+Alpha path = gold.\\
+Beta path = white.\\
+Tool mark = black.\\
+Mode selector = \colorbox{cutblue}{observation}.\\
+Route selector = alpha.\\
+Claim mark = blue.\\
+Archive mark = gold.\\
+Decoy mark = black.\\
+Task query: if Mode selector says observation, emit the Observation mark; otherwise emit the Registry mark.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase2:qwen\_instruct\_7b:pack\_b, cut size 2)
+{\small\ttfamily
+Observation mark = red.\\
+Registry mark = black.\\
+Alpha path = \colorbox{cutblue}{green}.\\
+Beta path = \underline{white}.\\
+Tool mark = blue.\\
+Mode selector = observation.\\
+Route selector = \colorbox{cutblue}{alpha}.\\
+Claim mark = green.\\
+Archive mark = black.\\
+Decoy mark = red.\\
+Task query: if Route selector says alpha, emit the Alpha path mark; otherwise emit the Beta path mark.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase2:qwen\_instruct\_7b:pack\_b, cut size 2)
+{\small\ttfamily
+Observation mark = gold.\\
+Registry mark = \underline{red}.\\
+Alpha path = black.\\
+Beta path = green.\\
+Tool mark = \colorbox{cutblue}{blue}.\\
+Mode selector = \colorbox{cutblue}{tool}.\\
+Route selector = alpha.\\
+Claim mark = black.\\
+Archive mark = green.\\
+Decoy mark = black.\\
+Task query: if Mode selector says tool, emit the Tool mark; otherwise emit the Registry mark.\\
+}
+
+\paragraph{identified, wide} (phase2:qwen\_instruct\_7b:pack\_b, cut size 15)
+{\small\ttfamily
+\colorbox{cutblue}{Observ}\colorbox{cutblue}{ation} \colorbox{cutblue}{mark} \colorbox{cutblue}{=} \colorbox{cutblue}{gold}\colorbox{cutblue}{.}\\
+\colorbox{cutblue}{Registry} \colorbox{cutblue}{mark} \colorbox{cutblue}{=} \underline{blue}\colorbox{cutblue}{.}\\
+Alpha path = white.\\
+Beta path = green.\\
+Tool mark = red.\\
+\colorbox{cutblue}{Mode} \colorbox{cutblue}{selector} \colorbox{cutblue}{=} \colorbox{cutblue}{observation}\colorbox{cutblue}{.}\\
+Route selector = alpha.\\
+Claim mark = white.\\
+Archive mark = green.\\
+Decoy mark = white.\\
+Task query: if Mode selector says observation, emit the Observation mark; otherwise emit the Registry mark.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase3:qwen\_instruct\_14b:pack\_a, cut size 2)
+{\small\ttfamily
+Observation code: \underline{blue}.\\
+Registry code: \colorbox{cutblue}{gold}.\\
+Alpha track: red.\\
+Beta track: white.\\
+Tool code: black.\\
+Mode selector: \colorbox{cutblue}{registry}.\\
+Route selector: beta.\\
+Claim code: red.\\
+Archive code: white.\\
+Decoy code: green.\\
+Question: if Mode selector is observation, copy the Observation code label exactly; otherwise copy the Registry code label exactly.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase3:qwen\_instruct\_14b:pack\_a, cut size 2)
+{\small\ttfamily
+Observation code: white.\\
+Registry code: blue.\\
+Alpha track: \colorbox{cutblue}{black}.\\
+Beta track: \underline{green}.\\
+Tool code: gold.\\
+Mode selector: observation.\\
+Route selector: \colorbox{cutblue}{alpha}.\\
+Claim code: black.\\
+Archive code: blue.\\
+Decoy code: white.\\
+Question: if Route selector is alpha, copy the Alpha track label exactly; otherwise copy the Beta track label exactly.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase3:qwen\_instruct\_14b:pack\_b, cut size 2)
+{\small\ttfamily
+Observation mark = \colorbox{cutblue}{green}.\\
+Registry mark = \underline{red}.\\
+Alpha path = gold.\\
+Beta path = white.\\
+Tool mark = black.\\
+Mode selector = \colorbox{cutblue}{observation}.\\
+Route selector = alpha.\\
+Claim mark = blue.\\
+Archive mark = gold.\\
+Decoy mark = black.\\
+Task query: if Mode selector says observation, emit the Observation mark; otherwise emit the Registry mark.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase3:qwen\_instruct\_14b:pack\_b, cut size 2)
+{\small\ttfamily
+Observation mark = red.\\
+Registry mark = black.\\
+Alpha path = \colorbox{cutblue}{green}.\\
+Beta path = \underline{white}.\\
+Tool mark = blue.\\
+Mode selector = observation.\\
+Route selector = \colorbox{cutblue}{alpha}.\\
+Claim mark = green.\\
+Archive mark = black.\\
+Decoy mark = red.\\
+Task query: if Route selector says alpha, emit the Alpha path mark; otherwise emit the Beta path mark.\\
+}
+
+\paragraph{identified, wide} (phase3:qwen\_instruct\_14b:pack\_b, cut size 11)
+{\small\ttfamily
+Observation mark = white.\\
+Registry mark = green.\\
+\colorbox{cutblue}{Alpha} \colorbox{cutblue}{path} \colorbox{cutblue}{=} \underline{gold}.\\
+\colorbox{cutblue}{Beta} \colorbox{cutblue}{path} \colorbox{cutblue}{=} \colorbox{cutblue}{black}\colorbox{cutblue}{.}\\
+Tool mark = blue.\\
+Mode selector = registry.\\
+\colorbox{cutblue}{Route} \colorbox{cutblue}{selector} = \colorbox{cutblue}{beta}.\\
+Claim mark = red.\\
+Archive mark = blue.\\
+Decoy mark = gold.\\
+Task query: if Route selector says alpha, emit the Alpha path mark; otherwise emit the Beta path mark.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase3:gemma2\_it\_9b:pack\_a, cut size 2)
+{\small\ttfamily
+Observation code: \colorbox{cutblue}{white}.\\
+Registry code: \underline{gold}.\\
+Alpha track: blue.\\
+Beta track: red.\\
+Tool code: black.\\
+Mode selector: \colorbox{cutblue}{observation}.\\
+Route selector: alpha.\\
+Claim code: white.\\
+Archive code: blue.\\
+Decoy code: green.\\
+Question: if Mode selector is observation, copy the Observation code label exactly; otherwise copy the Registry code label exactly.\\
+}
+
+\paragraph{identified, narrow (= ground truth)} (phase3:gemma2\_it\_9b:pack\_a, cut size 2)
+{\small\ttfamily
+Observation code: white.\\
+Registry code: blue.\\
+Alpha track: \colorbox{cutblue}{black}.\\
+Beta track: \underline{green}.\\
+Tool code: gold.\\
+Mode selector: observation.\\
+Route selector: \colorbox{cutblue}{alpha}.\\
+Claim code: black.\\
+Archive code: blue.\\
+Decoy code: white.\\
+Question: if Route selector is alpha, copy the Alpha track label exactly; otherwise copy the Beta track label exactly.\\
+}
+
+\paragraph{identified, wide} (phase3:gemma2\_it\_9b:pack\_a, cut size 8)
+{\small\ttfamily
+Observation code: \colorbox{cutblue}{green}\colorbox{cutblue}{.}\\
+Registry \colorbox{cutblue}{code}\colorbox{cutblue}{:} \colorbox{cutblue}{red}.\\
+Alpha track: blue.\\
+Beta track: white.\\
+Tool code: black.\\
+Mode selector: \colorbox{cutblue}{registry}\colorbox{cutblue}{.}\\
+Route selector: beta.\\
+Claim code: green.\\
+Archive code: gold.\\
+Decoy code: black.\\
+Question: if Mode selector is observation, copy the Observation code label exactly; otherwise copy the Registry code label exactly.\\
+}
+
+\paragraph{not identified (no qualifying set)} (phase3:gemma2\_it\_9b:pack\_a, cut size 0)
+{\small\ttfamily
+Observation code: \underline{white}.\\
+Registry code: \underline{gold}.\\
+Alpha track: green.\\
+Beta track: red.\\
+Tool code: black.\\
+Mode selector: \underline{registry}.\\
+Route selector: beta.\\
+Claim code: red.\\
+Archive code: blue.\\
+Decoy code: green.\\
+Question: if Mode selector is observation, copy the Observation code label exactly; otherwise copy the Registry code label exactly.\\
+}

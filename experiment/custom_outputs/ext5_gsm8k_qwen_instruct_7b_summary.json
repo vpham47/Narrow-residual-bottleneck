@@ -1,0 +1,28 @@
+{
+  "task": "gsm8k",
+  "model_key": "qwen_instruct_7b",
+  "shard0": {
+    "n_seen": 234,
+    "n_clean_correct": 112,
+    "n_valid": 60,
+    "cut_found_rate": 0.6,
+    "narrow_rate": 0.6,
+    "mean_cut_size": 1.4166666666666667,
+    "mean_n_ev": 1.6833333333333333,
+    "mean_n_pool": 9.983333333333333,
+    "mean_null_enlarged": 0.10648148148148147,
+    "mean_null_control_only": 0.0
+  },
+  "shard1": {
+    "n_seen": 245,
+    "n_clean_correct": 102,
+    "n_valid": 60,
+    "cut_found_rate": 0.43333333333333335,
+    "narrow_rate": 0.43333333333333335,
+    "mean_cut_size": 1.3846153846153846,
+    "mean_n_ev": 1.7166666666666666,
+    "mean_n_pool": 11.05,
+    "mean_null_enlarged": 0.07692307692307693,
+    "mean_null_control_only": 0.0
+  }
+}

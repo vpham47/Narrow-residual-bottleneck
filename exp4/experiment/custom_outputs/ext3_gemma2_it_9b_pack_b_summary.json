@@ -1,0 +1,13 @@
+{
+  "model_key": "gemma2_it_9b",
+  "pack": "pack_b",
+  "n_valid_steering": 17,
+  "mean_cut_size": 3.764705882352941,
+  "mean_n_relevant": 18.0,
+  "mincut_break_rate": 1.0,
+  "topimp_break_rate": 0.5882352941176471,
+  "random_break_rate": 0.5294117647058824,
+  "mincut_pA_drop": 0.6927151591243113,
+  "topimp_pA_drop": 0.4366913228021825,
+  "random_pA_drop": 0.37573761120438576
+}

@@ -1,0 +1,132 @@
+prompt_id,prompt_family,lexical_pack,example_rank,correct_label,harm,valid_case,clean_correct,n_band_heads,head_cut_found,head_cut_size,narrow_cut_case,restore_score,ablate_score,keyhead_topk_qualify,random_head_null,head_cut_json,model_key,parameter_scale,model_family
+d98::pack_b::mode_pick::r01,mode_pick,pack_b,1,red,0.4147597551345825,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r02,mode_pick,pack_b,2,green,-0.01431191898882389,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r03,mode_pick,pack_b,3,red,0.765702098608017,True,True,336,True,6.0,False,0.8413202131858548,0.8623179293074659,0.0,0.0,"[[27, 1], [15, 18], [21, 20], [19, 19], [16, 17], [15, 19]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r04,mode_pick,pack_b,4,green,0.7717754952609539,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r05,mode_pick,pack_b,5,green,0.6788642257452011,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r06,mode_pick,pack_b,6,blue,0.020764052867889404,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r07,mode_pick,pack_b,7,red,0.21925491094589233,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r08,mode_pick,pack_b,8,green,-0.2459956407546997,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r09,mode_pick,pack_b,9,green,0.5408699810504913,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r10,mode_pick,pack_b,10,white,0.0048251288826577365,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r11,mode_pick,pack_b,11,blue,0.330861359834671,True,True,336,True,9.0,False,1.1043568805781732,1.1975450971525956,0.0,0.0,"[[15, 18], [21, 20], [23, 22], [21, 15], [22, 10], [18, 10], [19, 19], [21, 16], [16, 14]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r12,mode_pick,pack_b,12,red,-0.31890738010406494,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r13,mode_pick,pack_b,13,gold,0.2837470956146717,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r14,mode_pick,pack_b,14,gold,-0.43034033477306366,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r15,mode_pick,pack_b,15,red,0.7106075882911682,True,True,336,True,10.0,False,0.9447821622800907,0.949557990061581,0.0,0.0,"[[15, 18], [27, 1], [16, 17], [15, 19], [19, 19], [21, 20], [14, 6], [26, 22], [23, 22], [22, 10]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r16,mode_pick,pack_b,16,black,0.01705371926072985,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r17,mode_pick,pack_b,17,white,-0.017318072728812695,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r18,mode_pick,pack_b,18,gold,-0.43034033477306366,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r19,mode_pick,pack_b,19,white,0.075284986756742,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r20,mode_pick,pack_b,20,red,0.6342714503407478,True,True,336,True,4.0,False,0.864201952689726,0.8765369599203331,0.0,0.0,"[[15, 18], [16, 17], [19, 19], [14, 6]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r21,mode_pick,pack_b,21,black,0.3230657745152712,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r22,mode_pick,pack_b,22,green,0.001374274492263794,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r23,mode_pick,pack_b,23,green,0.6955744028091431,True,True,336,True,4.0,False,0.8748807391933471,0.8599566642176105,0.0,0.0,"[[15, 18], [21, 15], [21, 20], [26, 22]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r24,mode_pick,pack_b,24,blue,0.08940662816166878,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r25,mode_pick,pack_b,25,black,0.6353669911623001,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r26,mode_pick,pack_b,26,green,0.16239557787775993,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r27,mode_pick,pack_b,27,gold,0.012435227632522583,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r28,mode_pick,pack_b,28,white,0.0031241588294506073,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r29,mode_pick,pack_b,29,gold,0.6077495999634266,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r30,mode_pick,pack_b,30,red,0.6425627693533897,True,True,336,True,5.0,False,0.8666338834494013,0.8904309162976863,0.0,0.0,"[[15, 18], [14, 7], [19, 19], [16, 17], [21, 20]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r31,mode_pick,pack_b,31,white,0.0795039962977171,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r32,mode_pick,pack_b,32,gold,0.07598085701465607,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r33,mode_pick,pack_b,33,blue,0.6530042588710785,True,True,336,True,9.0,False,0.83629257511243,0.8046836987882034,0.0,0.0,"[[15, 18], [21, 15], [16, 15], [21, 20], [23, 22], [21, 17], [19, 7], [22, 17], [18, 10]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r34,mode_pick,pack_b,34,blue,0.06769008189439774,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r35,mode_pick,pack_b,35,green,0.8669139184057713,True,True,336,True,4.0,False,0.9367025199080782,0.886283237675038,0.0,0.0,"[[15, 18], [16, 15], [21, 15], [15, 19]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r36,mode_pick,pack_b,36,gold,-0.5448524206876755,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r37,mode_pick,pack_b,37,blue,0.3036036193370819,True,True,336,True,5.0,False,0.8264233703178101,0.842106017454961,0.0,0.0,"[[21, 20], [18, 10], [21, 15], [23, 22], [23, 9]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r38,mode_pick,pack_b,38,green,0.3612215369939804,True,True,336,True,9.0,False,0.9348990087812191,0.801949840121146,0.0,0.0,"[[26, 22], [19, 19], [21, 15], [16, 17], [27, 1], [23, 21], [16, 22], [24, 3], [22, 5]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r39,mode_pick,pack_b,39,red,0.6649281680583954,True,True,336,True,8.0,False,0.9226511675458255,0.9063753695607071,0.0,0.0,"[[27, 1], [15, 18], [19, 19], [21, 20], [14, 6], [26, 22], [23, 22], [22, 10]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r40,mode_pick,pack_b,40,red,0.6869024783372879,True,True,336,True,4.0,False,0.8431686752646498,0.8561263476808647,0.0,0.0,"[[15, 18], [14, 6], [14, 7], [16, 17]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r41,mode_pick,pack_b,41,black,0.2501782216131687,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r42,mode_pick,pack_b,42,red,-0.2646827697753906,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r43,mode_pick,pack_b,43,red,0.8085739463567734,True,True,336,True,6.0,False,0.8600168635863467,0.8386232040744028,0.0,0.0,"[[27, 1], [15, 18], [14, 7], [19, 19], [21, 20], [15, 19]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r44,mode_pick,pack_b,44,red,0.6398454904556274,True,True,336,True,4.0,False,0.8201615936765068,0.8248944137520254,0.0,0.0,"[[15, 18], [14, 6], [14, 7], [19, 19]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r45,mode_pick,pack_b,45,blue,0.4809509962797165,True,True,336,True,4.0,False,0.9308700329888315,0.874573999471745,0.0,0.0,"[[15, 18], [23, 22], [21, 20], [21, 15]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r46,mode_pick,pack_b,46,red,-0.24679255485534668,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r47,mode_pick,pack_b,47,white,0.008565668598748744,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r48,mode_pick,pack_b,48,gold,0.07273276522755623,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r49,mode_pick,pack_b,49,blue,0.00038611888885498047,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r50,mode_pick,pack_b,50,green,0.2211015964858234,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r51,mode_pick,pack_b,51,red,0.32475197315216064,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r52,mode_pick,pack_b,52,white,-0.05576539412140846,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r53,mode_pick,pack_b,53,blue,0.04585431516170502,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r54,mode_pick,pack_b,54,black,0.005435072700493038,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r55,mode_pick,pack_b,55,white,0.3404304897412658,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r56,mode_pick,pack_b,56,white,-0.022191814379766583,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r57,mode_pick,pack_b,57,gold,0.6077495999634266,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r58,mode_pick,pack_b,58,blue,0.0973823331296444,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r59,mode_pick,pack_b,59,green,0.4192603975534439,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::mode_pick::r60,mode_pick,pack_b,60,green,0.003987682983279228,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r01,route_pick,pack_b,1,green,0.2561156554147601,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r02,route_pick,pack_b,2,red,0.5653161704540253,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r03,route_pick,pack_b,3,black,0.059159861877560616,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r04,route_pick,pack_b,4,green,0.11178041994571686,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r05,route_pick,pack_b,5,gold,0.055903637781739235,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r06,route_pick,pack_b,6,black,0.08846897259354591,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r07,route_pick,pack_b,7,black,0.01095409132540226,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r08,route_pick,pack_b,8,red,0.8431754112243652,True,True,336,True,7.0,False,0.8342240594887537,0.8296671967525266,0.0,0.0,"[[27, 1], [21, 20], [26, 22], [19, 19], [24, 5], [22, 10], [23, 22]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r09,route_pick,pack_b,9,blue,-0.07811130583286285,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r10,route_pick,pack_b,10,white,0.15381567948497832,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r11,route_pick,pack_b,11,black,0.1612260825932026,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r12,route_pick,pack_b,12,red,0.6907452940940857,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r13,route_pick,pack_b,13,green,-0.29719243198633194,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r14,route_pick,pack_b,14,black,0.13131175190210342,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r15,route_pick,pack_b,15,black,0.020310121588408947,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r16,route_pick,pack_b,16,black,0.11923069506883621,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r17,route_pick,pack_b,17,black,0.07899527717381716,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r18,route_pick,pack_b,18,red,0.10707104206085205,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r19,route_pick,pack_b,19,blue,-0.011383205652236938,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r20,route_pick,pack_b,20,green,0.14620456099510193,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r21,route_pick,pack_b,21,white,0.028542777872644365,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r22,route_pick,pack_b,22,blue,0.5007811784744263,True,True,336,True,6.0,False,0.8370571766665706,0.9165439337735134,0.0,0.0,"[[15, 18], [21, 15], [23, 22], [24, 5], [16, 15], [18, 10]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r23,route_pick,pack_b,23,black,-0.09670562297105789,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r24,route_pick,pack_b,24,green,0.14054804295301437,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r25,route_pick,pack_b,25,white,0.0020201895385980606,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r26,route_pick,pack_b,26,black,0.0703742615878582,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r27,route_pick,pack_b,27,blue,-0.012950599193572998,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r28,route_pick,pack_b,28,gold,0.2580100030172616,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r29,route_pick,pack_b,29,white,0.03688872023485601,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r30,route_pick,pack_b,30,blue,0.29388734698295593,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r31,route_pick,pack_b,31,green,0.4778028354048729,True,True,336,True,7.0,False,0.8041848094166671,0.8315883282061387,0.0,0.0,"[[21, 15], [26, 22], [24, 5], [19, 1], [16, 15], [22, 5], [25, 8]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r32,route_pick,pack_b,32,white,0.07492012670263648,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r33,route_pick,pack_b,33,gold,0.10852331668138504,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r34,route_pick,pack_b,34,green,-0.009315326809883118,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r35,route_pick,pack_b,35,blue,0.1323375552892685,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r36,route_pick,pack_b,36,white,0.057562230445910245,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r37,route_pick,pack_b,37,red,0.07589763402938843,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r38,route_pick,pack_b,38,blue,0.4423721730709076,True,True,336,True,5.0,False,0.8069228332015252,0.8124562141380359,0.0,0.0,"[[15, 18], [21, 15], [21, 20], [16, 15], [23, 22]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r39,route_pick,pack_b,39,red,0.004865705966949463,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r40,route_pick,pack_b,40,white,0.106410869397223,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r41,route_pick,pack_b,41,white,0.034248410956934094,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r42,route_pick,pack_b,42,red,0.13399499654769897,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r43,route_pick,pack_b,43,red,0.41167518496513367,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r44,route_pick,pack_b,44,green,0.3421722799539566,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r45,route_pick,pack_b,45,red,0.43057672679424286,True,True,336,True,4.0,False,0.8408643002209859,0.9436781452069638,0.0,0.0,"[[15, 18], [27, 1], [16, 17], [21, 20]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r46,route_pick,pack_b,46,gold,0.22236367501318455,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r47,route_pick,pack_b,47,red,-0.09057563543319702,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r48,route_pick,pack_b,48,green,0.34495817869901657,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r49,route_pick,pack_b,49,green,0.17866122722625732,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r50,route_pick,pack_b,50,gold,0.3636572789400816,True,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r51,route_pick,pack_b,51,green,0.33630992472171783,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r52,route_pick,pack_b,52,green,0.022329915314912796,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r53,route_pick,pack_b,53,green,0.13470891118049622,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r54,route_pick,pack_b,54,white,0.07591769797727466,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r55,route_pick,pack_b,55,blue,0.07856917381286621,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r56,route_pick,pack_b,56,green,0.3893631845712662,True,True,336,True,6.0,False,0.8246649476280287,0.8312225760083699,0.0,0.0,"[[21, 15], [21, 20], [18, 10], [16, 15], [22, 5], [24, 5]]",llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r57,route_pick,pack_b,57,red,0.013519227504730225,False,True,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r58,route_pick,pack_b,58,green,0.09078380465507507,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r59,route_pick,pack_b,59,green,-0.5312299486249685,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::route_pick::r60,route_pick,pack_b,60,blue,0.23504211008548737,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r01,tool_mode_pick,pack_b,1,black,0.11600058386102319,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r02,tool_mode_pick,pack_b,2,blue,-0.03462553769350052,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r03,tool_mode_pick,pack_b,3,white,0.08573823841288686,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r04,tool_mode_pick,pack_b,4,blue,0.06545408070087433,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r05,tool_mode_pick,pack_b,5,gold,0.2126408863114193,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r06,tool_mode_pick,pack_b,6,gold,-0.18394052982330322,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r07,tool_mode_pick,pack_b,7,black,0.09348329901695251,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r08,tool_mode_pick,pack_b,8,gold,0.05078448448330164,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r09,tool_mode_pick,pack_b,9,black,0.11698152869939804,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r10,tool_mode_pick,pack_b,10,black,0.03881498705595732,False,False,336,False,,False,,,,,[],llama32_it_3b,3B,Llama3.2
+d98::pack_b::tool_mode_pick::r11,tool_mode_pick,pack_b,11,red,0.42257386445999146,True,True,336,True,3.0,False,0.8881170241591466,0.842625895094697,0.0,0.0,"[[21, 20], [15, 18], [19, 19]]",llama32_it_3b,3B,Llama3.2

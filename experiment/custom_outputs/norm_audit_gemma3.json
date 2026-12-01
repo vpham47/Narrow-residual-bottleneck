@@ -1,0 +1,52 @@
+[
+  {
+    "architecture": {
+      "model_key": "gemma3_it_4b",
+      "model_type": "gemma3",
+      "num_layers": 34,
+      "hidden_size": null,
+      "block_submodules": [
+        "self_attn",
+        "mlp",
+        "input_layernorm",
+        "post_attention_layernorm",
+        "pre_feedforward_layernorm",
+        "post_feedforward_layernorm"
+      ],
+      "block_norm_modules": {
+        "input_layernorm": "Gemma3RMSNorm",
+        "post_attention_layernorm": "Gemma3RMSNorm",
+        "pre_feedforward_layernorm": "Gemma3RMSNorm",
+        "post_feedforward_layernorm": "Gemma3RMSNorm",
+        "self_attn.q_norm": "Gemma3RMSNorm",
+        "self_attn.k_norm": "Gemma3RMSNorm"
+      },
+      "final_norm": "norm:Gemma3RMSNorm",
+      "norm_placement": {
+        "forward_available": true,
+        "uses_input_layernorm": true,
+        "uses_post_attention_layernorm": true,
+        "uses_pre_feedforward_layernorm": true,
+        "uses_post_feedforward_layernorm": true,
+        "norm_style": "sandwich_norm",
+        "post_attn_ln_applied_to": "residual_before_mlp"
+      },
+      "has_qk_norm": true
+    },
+    "patch_site_validation": {
+      "model_key": "gemma3_it_4b",
+      "patch_layer_index": 17,
+      "hidden_states_dtype": "torch.bfloat16",
+      "hidden_states_device": "cuda:0",
+      "pre_hook_input_shape": [
+        17,
+        2560
+      ],
+      "max_abs_diff_hs_vs_prehook": 0.0,
+      "mean_abs_diff": 0.0,
+      "relative_diff": 0.0,
+      "patch_site_valid": true,
+      "interpretation": "hidden_states[L] IS the block-L input (this method pre-hook patch site is consistent)"
+    }
+  }
+]
