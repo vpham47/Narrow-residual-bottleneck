@@ -14,54 +14,42 @@ depth. **(f)** Editing only the cut against an importance-ranked set and a rando
 This repository holds the code and the per-case result files behind every table in the
 paper.
 
+## Why this matters
+
+Interpretability usually explains a model by ranking its parts (heads, features, or input
+tokens) by how much each one matters. The top of the ranking is then treated as the
+mechanism: people name it, edit it, steer it, and prune what ranks low. All of this assumes
+the answer is actually computed through those top parts. A ranking cannot check that, since
+it scores each part on its own, and when the assumption is wrong nothing warns you.
+
 ## The idea
 
-When a language model answers a question about a passage, where inside the model must the
-deciding information pass? Instead of ranking components by importance, we look for the
-bottleneck: the smallest set of internal positions the evidence must pass through to reach
-the answer, which we call **the cut**. Importance and bottleneck are not the same object:
-many components can each be important without any small set of them forming a neck that all
-the information funnels through.
+We look for the bottleneck instead: the smallest set of token positions, at one layer, that
+the deciding information must pass through. We call it **the cut**. To find it, we pair a
+prompt with a copy whose evidence is changed so the answer flips, and test a set two ways:
 
-To build a controlled test, we take a prompt the model answers correctly and make a scrubbed
-copy (an edited version in which the evidence is changed so the correct answer flips; we also
-call it the counterfactual, and the original the clean prompt). Given a candidate set of
-positions:
+1. **Restore.** Put the original states back at the set, inside the changed run. The
+   original answer must return.
+2. **Ablate.** Put the changed states at the set, inside the original run. The original
+   answer must break.
 
-1. **Restore (sufficiency).** Copy the original hidden state at those positions into the
-   scrubbed run and ask whether the correct answer returns.
-2. **Ablate (necessity).** Copy the scrubbed state into the original run and ask whether the
-   answer breaks.
-
-A size-matched permutation null makes this falsifiable: the cut must pass far more often
-than random sets of its size.
+The cut must pass both far more often than random sets of the same size, so a narrow
+bottleneck is a claim that can fail.
 
 ## Main findings
 
-1. **A falsifiable test for a narrow bottleneck.** We define the cut as the smallest set of
-   evidence-token positions, at a single residual-stream layer, that both restores a scrubbed
-   prompt and severs a clean one, and we require it to pass both far more often than random
-   sets of the same size. The cut passes in 0.98 of cases against 0.01 for random sets, using
-   two to three positions (Section 4.1).
-2. **The cut is the right set, not an artifact of the test that found it.** Without being
-   told which tokens matter, the search recovers the task's two deciding tokens in 0.87 of
-   cases. The cut, kept fixed after it is found on one counterfactual, passes on new
-   counterfactuals in 0.90 of cases against 0.02 for random sets. Replacing it with a neutral
-   state that favors no answer still breaks the answer in 0.85 of cases, so the answer
-   depends on what the cut holds, not on a competing state injected there (Section 4.2).
-3. **A bottleneck is not the top of an importance ranking.** We also run the same search over
-   attention heads. Holding the set size, the two-sided test, and the model fixed and
-   changing only how the set is selected, the same-size set of heads ranked highest by direct
-   logit attribution fails the test the cut passes, across four model families, with a
-   random-head control passing in exactly none. At the position level, same-size sets chosen
-   by causal patching, attribution patching, or integrated gradients pass on new
-   counterfactuals in at most 0.57 of cases, against 0.90 for the cut (Section 4.3).
-4. **The cut is a useful edit target and holds on real text.** At equal edit budget, patching
-   only the cut breaks the answer in every case, against 0.20 to 0.53 for a random set of the
-   same size (Section 4.4). The narrow cut reappears on real single-hop, multi-hop,
-   arithmetic, and long-context question answering, where random sets drawn from the context
-   the counterfactual changes never pass, and across three normalization schemes
-   (Section 4.5).
+- **It is narrow.** The cut is two to three positions (one to two on real text) and passes
+  in 0.98 of cases, against 0.01 for random sets.
+- **It is the right set.** Without being told which tokens matter, it lands on the task's
+  two deciding tokens in 0.87 of cases. Kept fixed, it still passes on new counterfactuals
+  (0.90 against 0.02), and it is still needed when nothing pushes toward another answer
+  (0.85).
+- **It is not an importance ranking.** The top heads by direct logit attribution pass in at
+  most 0.16 of cases. Same-size sets from causal patching, attribution patching, or
+  integrated gradients pass in at most 0.57, against 0.90 for the cut.
+- **It is useful and general.** Editing only the cut breaks the answer every time, against
+  0.20 to 0.53 for random sets. The cut holds on SQuAD, HotpotQA, GSM8K, and long-context
+  Natural Questions, across three normalization schemes.
 
 ## Repository layout
 
